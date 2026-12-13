@@ -26,7 +26,7 @@ import urllib.request
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 TOPIC = os.environ.get('TOPIC', 'dune')
 CONTENT = os.path.join(ROOT, 'content', TOPIC)
-STYLE = os.path.join(CONTENT, 'media', 'stil', 'tempel1-codex-stilark.webp')
+STYLE = os.path.join(CONTENT, 'media', 'stil', 'dune-stilark.webp')
 TEXT_MODEL = os.environ.get('GEMINI_TEXT_MODEL', 'gemini-3.5-flash')
 IMAGE_MODEL = os.environ.get('GEMINI_IMAGE_MODEL', 'gemini-3-pro-image')
 TEMPLATE = open(os.path.join(ROOT, 'tools', 'billeder', 'skabelon.txt'), encoding='utf-8').read()
@@ -70,15 +70,16 @@ def sections(text):
 
 
 def motif(chapter_title, heading, body):
-    prompt = f"""You plan illustrations for a Danish app about the history of the Maya, drawn in the style of an ancient Maya codex.
+    prompt = f"""You plan illustrations for a Danish app that prepares adults for the film Dune: Part Three by retelling Dune Part One and Part Two (Frank Herbert's novel and Denis Villeneuve's films). The illustrations are original gouache-and-ink paintings in the style of a 1960s science-fiction book cover – never film stills.
 Chapter: {chapter_title}
 Section heading: {heading}
 Section text (Danish):
 {body}
 
-Decide if an illustration helps here. Skip practical sections (opening hours, prices, address, lists of questions or tips on how to read things) – set skip=true.
-Otherwise describe ONE scene that shows the core of this section, historically accurate (architecture, clothing, objects, landscape, period), concrete and visual, 60-120 words, in English.
-No written text or numbers in the image except decorative glyphs. Avoid gore. Do not show modern people unless the section is about today.
+Decide if an illustration helps here. Skip practical sections (cinema tips, checklists, lists of questions, quizzes, cast lists, how to use the app) – set skip=true.
+Otherwise describe ONE scene that shows the core of this section: concrete and visual (desert landscape, sandworms, ornithopters, stillsuits, palaces, objects, mood), 60-120 words, in English.
+Rules: people are small, stylized or hooded figures seen from a distance or from behind – never portraits, and never resembling any actor. Do not copy film scenes, posters or costumes recognisably. Nothing about Dune Messiah or Part Three beyond the section text. No written text, letters or numbers in the image. Avoid gore.
+Vary the composition from section to section – avoid the cliché of a lone figure on a ridge looking at the desert; use interiors, close-ups of objects, crowds, machines, architecture, night scenes where they fit. Spice (melange) is orange-cinnamon dust; spice-addicted eyes are blue.
 Also give a short Danish caption (max 20 words, says what we see, no "illustration") and a Danish alt text (max 15 words)."""
     body = {
         'contents': [{'parts': [{'text': prompt}]}],
@@ -96,7 +97,7 @@ Also give a short Danish caption (max 20 words, says what we see, no "illustrati
 
 def draw(text, out):
     style = base64.b64encode(open(STYLE, 'rb').read()).decode()
-    prompt = TEMPLATE.replace('[MOTIV – beskriv på engelsk, med præcise detaljer om arkitektur, genstande, tøj og landskab]', text)
+    prompt = TEMPLATE.replace('[MOTIV – beskriv på engelsk, med præcise detaljer om landskab, genstande, tøj og stemning]', text)
     body = {
         'contents': [{'parts': [{'inlineData': {'mimeType': 'image/webp', 'data': style}}, {'text': prompt}]}],
         'generationConfig': {'responseModalities': ['IMAGE'], 'imageConfig': {'aspectRatio': '4:3'}},

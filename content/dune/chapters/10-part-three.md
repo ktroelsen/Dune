@@ -24,9 +24,13 @@ Dune: Part Three er tredje del af Denis Villeneuves fortælling om Paul Atreides
 
 ## Bogen bag filmen
 
+![En lille tildækket skikkelse kaster en lang skygge i en gigantisk tronsal.](afsnit/10-part-three-1.webp "En ensom skikkelse i mørke kapper står foran en enorm, tom guldtrone i en mørk stensal.")
+
 Filmen bygger på Dune Messiah, Frank Herberts anden Dune-bog fra 1969. Den er meget kortere end den første og meget anderledes: der er færre slag i ørkenen og mere politik, intriger og samvittighedskvaler. Herbert skrev den blandt andet, fordi han syntes, at læserne havde misforstået Paul som en helt. Dune Messiah viser prisen for at blive en messias.
 
 ## Mange år senere
+
+![Hætteklædte skikkelser samlet omkring et glødende kort i en mørk stensal.](afsnit/10-part-three-2.webp "En skummelt belyst sal, hvor tilslørede skikkelser samles i skyggerne under kejserens fjerne blik.")
 
 Historien springer mange år frem – i bogen 12 år. Paul er blevet kejser. Den hellige krig, som begyndte i slutningen af Part Two, har raset gennem universet i hans navn, og i bogen er milliarder døde. Fremenerne er blevet en hær, og Paul er blevet en gud for sine tilhængere.
 
@@ -42,6 +46,8 @@ Nyt ansigt er Robert Pattinson som Scytale, en ansigtsdanser fra Bene Tleilax. A
 
 ## Nye ord
 
+![Mørkt laboratorium med lysende glassylindere, der indeholder menneskelige skikkelser.](afsnit/10-part-three-4.webp "Et hemmeligt laboratorium hos Bene Tleilax, hvor kropstanke og genetiske skabelser udvikles i mørket.")
+
 - **Ghola**: et menneske, der er dyrket frem af en død persons celler. Det ligner den døde, men har ikke uden videre den dødes minder.
 - **Ansigtsdanser**: en slags formskifter fra Bene Tleilax, der kan efterligne andre menneskers udseende og stemme.
 - **Bene Tleilax**: et lukket, mystisk folk af genetiske håndværkere, som ingen rigtig stoler på.
@@ -51,6 +57,8 @@ Nyt ansigt er Robert Pattinson som Scytale, en ansigtsdanser fra Bene Tleilax. A
 Part Three havde verdenspremiere i Los Angeles den 2. december 2026. Den kommer i biograferne i midten af december – i Europa fra omkring den 16. december og i USA den 18. december. Tjek din biograf for den danske premieredato.
 
 ## Det skal du huske
+
+![Hætteklædte skikkelser i en mørk stensal omkring en lysende skål med orange krydderi.](afsnit/10-part-three-6.webp "Bene Gesserits skæbnesvangre tab af kontrol over Kwisatz Haderach og den dyrebare krydderi-magt.")
 
 - Paul har set fremtiden og valgt den hellige krig, fordi han mente, at de andre veje var værre.
 - Chani elsker Paul, men hun gik fra ham, da han blev messias og giftede sig med Irulan for at blive kejser.

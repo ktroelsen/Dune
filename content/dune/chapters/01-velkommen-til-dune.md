@@ -37,11 +37,15 @@ Denne app hjælper dig med at huske, hvad der skete i de to første film, så du
 
 ## Bogen fra 1965
 
+![En lille skikkelse ser ud over et gyldent ørkenlandskab med store sandklitter.](afsnit/01-velkommen-til-dune-1.webp "En enlig skikkelse står på en sandklit og betragter det uendelige ørkenlandskab under to måner.")
+
 Den amerikanske forfatter Frank Herbert skrev romanen Dune, som udkom i 1965. Den blev først afvist af en lang række forlag, men blev siden en af de mest solgte science fiction-romaner nogensinde. Herbert fik idéen, mens han skrev om sandklitter i Oregon, som myndighederne prøvede at holde på plads med græs. Det fik ham til at tænke på økologi, ørkener og på, hvem der ejer en planets rigdomme.
 
 Herbert skrev selv fem bøger mere: Dune Messiah i 1969, Children of Dune i 1976, God Emperor of Dune i 1981, Heretics of Dune i 1984 og Chapterhouse: Dune i 1985. Han døde i 1986.
 
 ## Filmene
+
+![En lille hætteklædt figur kigger ud over et orange ørkenlandskab med en sandorm.](afsnit/01-velkommen-til-dune-2.webp "En ensom skikkelse skuer ud over et storslået ørkenlandskab med en kæmpemæssig sandorm og en fjerntliggende klippeby.")
 
 Dune er blevet filmatiseret flere gange. David Lynch lavede en film i 1984, og der kom en tv-serie i år 2000. Den chilenske instruktør Alejandro Jodorowsky forsøgte i 1970'erne, men hans film blev aldrig lavet.
 
@@ -50,6 +54,8 @@ Den canadiske instruktør Denis Villeneuve delte den første bog i to film. Dune
 Dune: Part Three bygger på den anden bog, Dune Messiah. Filmen har premiere i midten af december 2026. Timothée Chalamet spiller igen Paul, og Zendaya spiller Chani.
 
 ## Hvorfor er Dune så populær?
+
+![En skikkelse på en klippe ser ud over et ørkenlandskab under to måner.](afsnit/01-velkommen-til-dune-3.webp "En hætteklædt skikkelse skuende ud over Arrakis' uendelige sandklitter og glødende krydderistøv.")
 
 Dune har inspireret meget af den science fiction, der kom bagefter – også Star Wars. Universet er stort og gennemtænkt, med sit eget sprog, sine egne religioner og sin egen politik. Samtidig er historien overraskende moderne: den handler om kampen om et værdifuldt råstof, om klima og vand og om, hvad der sker, når et folk sætter al sin tro på én frelser.
 

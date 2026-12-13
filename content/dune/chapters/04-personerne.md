@@ -27,6 +27,8 @@ Dune har mange personer, og navnene kan være svære at holde styr på. Her er d
 
 ## Hus Atreides
 
+![Et storslået stenkammer med atreidesbannere og små figurer omkring et lysende hologrambord.](afsnit/04-personerne-1.webp "Hus Atreides samlet omkring et lysende kortbord i et storslået stenkammer før afrejsen.")
+
 **Paul Atreides** (Timothée Chalamet) er hertugens søn og arving, 15 år i bogen og lidt ældre i filmen. Han er trænet af de bedste: i kamp af Gurney og Duncan, i strategi af Thufir og i Bene Gesserit-kunster af sin mor. Han har drømme, der viser sig at være syner af fremtiden. Hos fremenerne får han navnene Usul og Muad'Dib.
 
 **Hertug Leto Atreides** (Oscar Isaac) er Pauls far, en æresmand, som er populær blandt de andre huse. Netop derfor ser kejseren ham som en trussel.
@@ -43,6 +45,8 @@ Dune har mange personer, og navnene kan være svære at holde styr på. Her er d
 
 ## Hus Harkonnen
 
+![En enorm svævende silhuet over små opstillede vagter i en mørk, stram tronsal.](afsnit/04-personerne-2.webp "Den svævende baron overskuer sine tropper i en monumental hall på den industrielle planet Giedi Prime.")
+
 **Baron Vladimir Harkonnen** (Stellan Skarsgård) er husets enorme, svævende overhoved – grusom, snu og uden skrupler. Han har styret Arrakis i 80 år og vil have planeten tilbage.
 
 **Glossu Rabban** (Dave Bautista) er baronens ældre nevø, kaldet »Udyret«. Han presser krydderi ud af Arrakis med vold.
@@ -53,6 +57,8 @@ Dune har mange personer, og navnene kan være svære at holde styr på. Her er d
 
 ## Kejseren og hoffet
 
+![En storslået tronsal med små tilslørede skikkelser og et gyldent sæde i baggrunden.](afsnit/04-personerne-3.webp "Kejserens hof med skikkelser i tunge gevandter under det storslåede kejserlige palads' knejsende søjler.")
+
 **Padishah-kejser Shaddam IV** (Christopher Walken) af huset Corrino har i al hemmelighed hjulpet Harkonnerne med at knuse hus Atreides.
 
 **Prinsesse Irulan** (Florence Pugh) er kejserens ældste datter. Hun er trænet af Bene Gesserit og skriver dagbog om tidens begivenheder. Hun er også med i Part Three.
@@ -62,6 +68,8 @@ Dune har mange personer, og navnene kan være svære at holde styr på. Her er d
 **Lady Margot Fenring** (Léa Seydoux) er Bene Gesserit og hører til ved kejserens hof. I Part Two får hun en hemmelig opgave hos Feyd-Rautha.
 
 ## Fremenerne
+
+![En underjordisk klippehule med hætteklædte fremener i dragter og lysende blå øjne.](afsnit/04-personerne-4.webp "Fremenerne samlet i mørket i en underjordisk sietch på Arrakis.")
 
 **Chani** (Zendaya) er en ung fremen-kriger, som Paul har set i sine drømme længe før, han møder hende. Hun bliver Pauls store kærlighed. I filmene tvivler hun på profetien.
 
@@ -74,5 +82,7 @@ Dune har mange personer, og navnene kan være svære at holde styr på. Her er d
 **Shishakli** (Souheila Yacoub) er Chanis veninde og kampfælle i Part Two.
 
 ## Alia
+
+![En hætteklædt kvinde i en mørk hule overfor et lysende orange syn.](afsnit/04-personerne-5.webp "En hætteklædt kvinde i en grottesal, hvor orange krydderistøv danner et sløret syn af en fremtidig skikkelse.")
 
 **Alia Atreides** er Pauls lillesøster. I Part Two er hun endnu ikke født, men hun taler til Jessica fra maven, og Paul ser hende som voksen i et syn (spillet af Anya Taylor-Joy). I Part Three spiller Anya Taylor-Joy Alia igen.

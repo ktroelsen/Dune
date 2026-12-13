@@ -24,6 +24,8 @@ Part One begynder med en stemme, der fortæller om Arrakis: om krydderiet, om Ha
 
 ## Kejserens ordre
 
+![Et guldfarvet rumskib landet på en våd stenterrasse ved et mørkt hav.](afsnit/05-part-one-ankomsten-1.webp "En kejserlig udsending ankommer til Caladans kystslot for at overdrage ordren om Arrakis.")
+
 Året er 10191. En udsending fra kejseren kommer til Caladan i en stor ceremoni: hus Atreides skal overtage Arrakis og krydderiet fra Harkonnerne. Det lyder som en ære og en enorm rigdom. Men hertug Leto ved godt, at det er farligt. Hvorfor skulle kejseren tage den mest indbringende planet fra Harkonnerne og give den til deres værste fjende?
 
 Leto forklarer Paul, at han har tænkt sig at alliere sig med fremenerne. Hus Atreides har altid haft magt på havet og i luften. Nu skal de have »ørkenmagt«. Han siger også til Paul, at han ikke behøver at blive hertug, hvis han ikke vil – men at han ville blive en god en.
@@ -31,6 +33,8 @@ Leto forklarer Paul, at han har tænkt sig at alliere sig med fremenerne. Hus At
 Mens forberedelserne står på, træner Paul med Gurney og Duncan. Duncan er allerede rejst i forvejen til Arrakis for at finde fremenerne.
 
 ## Gom jabbar
+
+![En dreng har hånden i en sort boks, mens en tilsløret skikkelse holder en nål.](afsnit/05-part-one-ankomsten-2.webp "Paul anbringer sin hånd i den sorte boks under den tilslørede Pastor Moders overvågning.")
 
 En dag kommer Pastor Moder Gaius Helen Mohiam fra Bene Gesserit på besøg. Hun beder Paul stikke hånden ind i en sort boks, mens hun holder en giftig nål, gom jabbaren, mod hans hals. Boksen giver ham følelsen af, at hånden brænder op. Trækker han den ud, dør han.
 
@@ -40,6 +44,8 @@ Bagefter skælder Mohiam Jessica ud: hun skulle have født en datter. Ordenen h�
 
 ## Ankomsten
 
+![Hætteklædt mand står ved et stort stenbord i en solbelyst stensal.](afsnit/05-part-one-ankomsten-3.webp "Fremen-lederen Stilgar tilbyder hertugens råd sin mest dyrebare gave: vand spyttet på det massive stenbord.")
+
 Hus Atreides rejser i et af Gildets kæmpeskibe til Arrakis og bliver budt velkommen i Arrakeen. Fremenerne i byen kigger på Paul og Jessica med nysgerrighed – profetien om en frelser udefra er kendt. Husholdersken, Shadout Mapes, giver Jessica en kryskniv, en stor ære.
 
 Harkonnerne har efterladt residensen fuld af fælder. En nat angriber en lille svævende dræbermaskine Paul i hans værelse, men han fanger den i sidste øjeblik.
@@ -48,11 +54,15 @@ Duncan vender tilbage fra ørkenen og fortæller, at fremenerne er mange flere, 
 
 ## Krydderihøsteren
 
+![En enorm sandorm sluger en maskine i det orange ørkensand.](afsnit/05-part-one-ankomsten-4.webp "En enorm sandorm sluger krydderihøsteren, mens ornitoptere redder arbejderne ud af den orange støvsky.")
+
 Hertug Leto, Paul, Gurney og planetologen Liet Kynes flyver ud for at se en krydderihøster arbejde i ørkenen. Undervejs viser Kynes dem landskabet, og Paul mærker krydderiet i luften. En sandorm nærmer sig høsteren, og det store luftfartøj, der skulle løfte maskinen op, kommer ikke.
 
 Leto beslutter at redde arbejderne i stedet for krydderiet. Ornitopterne tager mændene om bord, mens ormen sluger hele høsteren. Kynes er imponeret: en hertug, der sætter folkene over profitten. Men Paul har fået krydderi i ansigtet derude, og hans syner bliver stærkere. Han ser krig, flammer og fanatikere, der kæmper i hans navn.
 
 ## Fælden lukker sig
+
+![Mørke silhuetter af officersskikkelser omkring et orange lysende kortbord i et dunkelt rum.](afsnit/05-part-one-ankomsten-5.webp "Harkonnen-officerer og sardaukar-kommandører samles i dæmpet belysning omkring et lysende kort over Arrakis.")
 
 Imens samler Harkonnerne deres styrker. Baron Harkonnen fortæller sine nærmeste, at kejseren i hemmelighed giver ham sardaukar-soldater til at knuse hus Atreides. Kejseren frygter hertug Leto, fordi han er så populær i Landsraad og har en hær, der næsten kan måle sig med sardaukarerne.
 

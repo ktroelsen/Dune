@@ -1,0 +1,474 @@
+{
+ "01-velkommen-til-dune#4": {
+  "heading": "Sådan bruger du appen",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "01-velkommen-til-dune#3": {
+  "heading": "Hvorfor er Dune så populær?",
+  "skip": false,
+  "motif": "A sweeping gouache-and-ink painting in the style of a 1960s sci-fi book cover depicting a vast Arrakis landscape under two alien moons. In the foreground, a small, stylized figure in a flowing desert robe stands atop a jagged basalt cliff, seen from behind as they gaze over an endless sea of rolling sand dunes. A colossal cloud of shimmering orange spice dust rises in the midground, catching vibrant light. In the upper sky, retro-futuristic mechanical ornithopters fly in formation. Heavy black ink lines outline the majestic rock formations, complemented by vibrant gouache washes of amber, violet, and deep cobalt blue, evoking themes of power, ecology, and myth.",
+  "caption": "En hætteklædt skikkelse skuende ud over Arrakis' uendelige sandklitter og glødende krydderistøv.",
+  "alt": "En skikkelse på en klippe ser ud over et ørkenlandskab under to måner.",
+  "src": "afsnit/01-velkommen-til-dune-3.webp"
+ },
+ "01-velkommen-til-dune#2": {
+  "heading": "Filmene",
+  "skip": false,
+  "motif": "An epic gouache and ink painting in a 1960s science-fiction book cover style. A tiny, hooded traveler stands on a high rocky ridge, looking out over a vast, sun-scorched desert landscape under a twin-mooned sky. In the middle distance, a colossal, stylized sandworm erupts from the golden sand, releasing a plume of glowing blue spice dust into the air. Above, a pair of sleek, winged ornithopters fly in formation toward a massive, brutalist cliffside city carved directly into distant sandstone mountains. Bold ink lines and warm, painterly gouache textures create a dramatic cinematic atmosphere. Correction: the spice plume is orange-cinnamon, not blue.",
+  "caption": "En ensom skikkelse skuer ud over et storslået ørkenlandskab med en kæmpemæssig sandorm og en fjerntliggende klippeby.",
+  "alt": "En lille hætteklædt figur kigger ud over et orange ørkenlandskab med en sandorm.",
+  "src": "afsnit/01-velkommen-til-dune-2.webp"
+ },
+ "01-velkommen-til-dune#1": {
+  "heading": "Bogen fra 1965",
+  "skip": false,
+  "motif": "A classic 1960s vintage science-fiction book cover illustration in textured gouache and dark ink lines. A small, cloaked figure stands atop a high ridge of rippling golden sand dunes under a vast, pale orange sky with two stylized moons. In the foreground, delicate, retro-futuristic mechanical devices and sparse desert grasses are embedded in the sand, holding the shifting crests in place. Distant, towering dust plumes rise from the endless desert ocean beyond, capturing the balance of desert ecology and planetary scale.",
+  "caption": "En enlig skikkelse står på en sandklit og betragter det uendelige ørkenlandskab under to måner.",
+  "alt": "En lille skikkelse ser ud over et gyldent ørkenlandskab med store sandklitter.",
+  "src": "afsnit/01-velkommen-til-dune-1.webp"
+ },
+ "02-universet#6": {
+  "heading": "Skjolde og knive",
+  "skip": false,
+  "motif": "A stylized 1960s science-fiction book cover gouache illustration depicting two masked duelists in an arched stone courtyard. One figure stands in defense, enveloped in a visible, iridescent, honeycomb-like translucent energy shield that shimmers blue. The second figure, seen from behind in dark draped attire, slowly extends a long, curved bone blade toward the defender's chest. Where the tip of the blade pierces the shimmering shield wall, the energy grid shifts to a warm orange glow, illustrating the slow-penetration effect of the Holtzman field. High-contrast ink lines define the architectural shadows, evoking classic mid-century visual futurism.",
+  "caption": "To maskerede krigere i duel, hvor en slank kniv langsomt gennemtrænger et skinnende energiskjold.",
+  "alt": "En kriger stikker en kniv igennem sin modstanders lysende energiskjold.",
+  "src": "afsnit/02-universet-6.webp"
+ },
+ "02-universet#5": {
+  "heading": "Krydderiet",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction book cover illustration in gouache and ink. In the foreground, an open metallic canister rests on a dusty ridge, spilling glowing, cinnamon-orange melange powder that swirls into the atmosphere. Beyond, a gargantuan spice harvesting machine with intricate vintage mechanical details moves across sprawling desert dunes under a dual-sun twilight. Tiny, anonymous figures clad in bulky retro-futuristic survival suits shovel orange dust into containers. The atmosphere is filled with vibrant orange particulates that contrast against a deep indigo sky, painted with rich brush textures and bold ink outlines.",
+  "caption": "Det værdifulde melange-støv samles ind af tunge maskiner på Arrakis' ørkensletter under en mørkegul sky.",
+  "alt": "Tunge maskiner opsamler orange krydderistøv på en fremmed ørkenplanet.",
+  "src": "afsnit/02-universet-5.webp"
+ },
+ "02-universet#4": {
+  "heading": "Bene Gesserit",
+  "skip": false,
+  "motif": "A moody, cavernous interior painted in gouache with deep midnight blue and heavy black ink outlines, reminiscent of a 1960s sci-fi book cover. Inside a towering basalt hall with geometric pillars, several veiled figures in long, flowing dark robes stand in silence. Seen from behind, a prominent hooded figure gazes up at a massive, glowing wall etched with intricate golden tapestry lines that branch like an ancient tree of bloodlines. Wisps of pale incense smoke drift around dark stone pedestals holding glowing glass spheres. The scene conveys mystery, hidden power, and centuries of calculated planning.",
+  "caption": "Mørke, hætteklædte skikkelser i en monumental hal foran en lysende væg med gyldne slægtslinjer.",
+  "alt": "Hætteklædte kvinder i en mørk hal foran et lysende mønster af slægtslinjer.",
+  "src": "afsnit/02-universet-4.webp"
+ },
+ "02-universet#3": {
+  "heading": "Rumfartsgildet",
+  "skip": false,
+  "motif": "A retro-futuristic 1960s science-fiction gouache painting set inside a vast Guild starship observation deck. In the center, a large translucent glass tank filled with swirling orange spice mist holds a shadowy, mutated Guild Navigator floating in suspension. Small, hooded figures in dark formal robes stand on a raised metal walkway in the lower foreground, their backs turned to the viewer as they monitor glowing analog control panels. Outside the vaulted arched window, deep space warps and folds around a massive cylindrical starship, creating shimmering concentric rings of violet and indigo light against a backdrop of distant stars.",
+  "caption": "En Gildonavigatør svæver i sit krydderikammer ombord på et af Rumfartsgildets enorme stjerneskibe.",
+  "alt": "En navigatør i et mistfyldt kammer ombord på et stjerneskib.",
+  "src": "afsnit/02-universet-3.webp"
+ },
+ "02-universet#2": {
+  "heading": "Kejseren og de store huse",
+  "skip": false,
+  "motif": "An expansive imperial audience hall on the planet Kaitain designed in a dramatic 1960s retro-futuristic style. High arched reticulated windows let in streaming golden sunlight that reflects off a polished obsidian floor. Tall, sweeping banners in deep crimson, ocean blue, and dark brass hang from towering marble pillars, symbolizing the rival Great Houses and the Imperial court. In the middle distance, small, stylized figures of ambassadors clad in rich hooded cloaks stand before a line of towering, heavily armored guards in angular white suits. Deep in the background, a high geometric throne sits on a stepped pedestal under a suspended metallic canopy, evoking absolute cosmic power and feudal tension. Correction: the imperial guards wear dark grey-and-ochre armour with tall helmets and long capes – no white armour, nothing resembling Star Wars troopers.",
+  "caption": "En kejserlig tronsal på planeten Kaitain, hvor de store adelsfamilier og kejserens gardister samles.",
+  "alt": "Storslået futuristisk tronsal med marmorsøjler, bannere og små hætteklædte skikkelser.",
+  "src": "afsnit/02-universet-2.webp"
+ },
+ "02-universet#1": {
+  "heading": "Ingen tænkende maskiner",
+  "skip": false,
+  "motif": "In a high-ceilinged, angular stone study illuminated by geometric sunbeams, a stylized mentat clad in heavy robes is seen from behind, seated at an oversized dark wood desk. The desk is covered in hand-drawn star charts, layered parchment scrolls, and delicate glass carafes filled with glowing ruby-red sapho fluid. In a shadowed corner, rusty, broken mechanical gears of ancient prohibited automata lie buried in dust. The palette uses deep cobalt blues, warm amber, and vivid crimson accents in a textured 1960s sci-fi book cover style, emphasizing human intellect over forbidden technology.",
+  "caption": "En mentat studerer stjernekort og skriftruller ved et skrivebord med safosaft, mens ødelagte tandhjul ligger i skyggen.",
+  "alt": "En kådeklædt mentat sidder ved et skrivebord med røde glasflasker og stjernekort.",
+  "src": "afsnit/02-universet-1.webp"
+ },
+ "03-arrakis-og-fremen#5": {
+  "heading": "Kolonisterne",
+  "skip": false,
+  "motif": "A colossal, angular spice harvester with heavy iron treads and rusted metallic plating dominates the mid-ground, churning up brilliant orange spice dust into the pale amber atmosphere. Dark exhaust billows from high smoke stacks against a sickly yellow sky. In the foreground, shadowed in the rocky crevice of a mesa, small hooded Fremen figures stand together, silently watching the massive industrial machine strip the desert floor. In the far distance, heavy brutalist fortresses rise from the dunes under two faint moons, capturing decades of oppressive planetary exploitation.",
+  "caption": "En enorm industrialiseret krydderihøster spreder orange støv, mens tavse fremenere iagttager udnyttelsen af deres planet.",
+  "alt": "En stor maskine høster krydderi i ørkenen under iagttagelse af hætteklædte skikkelser.",
+  "src": "afsnit/03-arrakis-og-fremen-5.webp"
+ },
+ "03-arrakis-og-fremen#4": {
+  "heading": "Profetien",
+  "skip": false,
+  "motif": "A vast subterranean Fremen cavern lit by shafts of golden sunlight piercing down through narrow rock fissures above. Fine orange spice dust floats suspended in the light beams. Deep in the background, towering sandstone walls are carved with ancient, stylized celestial symbols and veiled figures. In the midground, a group of dark, hooded Fremen in worn stillsuits kneel in deep shadows, their eyes subtly glowing with vibrant spice-blue light. In silhouette against a bright light shaft stands a mysterious, tall veiled Bene Gesserit figure in flowing black robes, placing a hand on a smaller hooded youth beside her. Retro 1960s sci-fi gouache style with deep cobalt blue and warm ochre tones.",
+  "caption": "Fremener knæler i en underjordisk hule foran en sløret Bene Gesserit-skikkelse og en ung udvalgt.",
+  "alt": "Hætteklædte skikkelser i en underjordisk grotte med udskårne stensymboler og stråler af orange støv.",
+  "src": "afsnit/03-arrakis-og-fremen-4.webp"
+ },
+ "03-arrakis-og-fremen#3": {
+  "heading": "Fremenerne",
+  "skip": false,
+  "motif": "A vast subterranean sietch cavern painted in rich gouache tones of dusty amber and deep indigo. High natural rock arches frame a huge, quiet underground water reservoir that reflects dim light. Small, stylized Fremen figures wearing dark, hooded stillsuits with face coverings stand along stone catwalks and narrow ledges near the water's edge, tending to the sacred water reserves. In the dramatic foreground, a shadowed hand holds a curved, milky-white crysknife made from a giant sandworm's tooth, catching a sharp glint of light. Tiny specks of luminescent orange spice dust float in the cooler air of the underground sanctuary.",
+  "caption": "Fremener i en underjordisk sietch samlet ved et skjult vandbassin dybt inde i Arrakis' klipper.",
+  "alt": "Hætteklædte figurer ved et underjordisk vandbassin inde i en mørk klippehule.",
+  "src": "afsnit/03-arrakis-og-fremen-3.webp"
+ },
+ "03-arrakis-og-fremen#2": {
+  "heading": "Sandormene",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction book cover illustration in rich gouache and heavy ink lines. In the foreground, a mechanical thumper stake is driven into a sun-baked orange sand dune, its rhythmic pounding disturbing the dust in concentric rings. Mid-ground reveals a gargantuan sandworm breaking through the desert crust, its massive ringed segments textured like aged leather and stone. Small hooded Fremen figures in rugged stillsuits scale the creature's flank, using long metal hooks to pull back its giant armor scales. High contrast sunlight casts deep violet shadows across the sweeping golden dunes, while faint swirls of luminescent orange spice dust float in the hot atmosphere.",
+  "caption": "En fremen bruger kroge til at ride på en gigantisk sandorm, mens en dunker banker i sandet.",
+  "alt": "En kæmpe sandorm stiger op af sandet med en lille fremen-rytter på ryggen.",
+  "src": "afsnit/03-arrakis-og-fremen-2.webp"
+ },
+ "03-arrakis-og-fremen#1": {
+  "heading": "En planet uden vand",
+  "skip": false,
+  "motif": "A 1960s science-fiction book cover illustration in gouache and ink depicting the night sky over Arrakis. Two distinct moons hover above sharp, craggy mountain peaks of the Shield Wall. The main moon shines brightly, its cratered surface naturally forming the dark silhouette of a small desert mouse with tall ears. In the foreground, a tiny stylized desert mouse perched on a weathered rock faces the wide desert expanse below. Deep indigo, midnight blue, and stark ink shadows dominate the sky, contrasted by soft sandy gouache textures on the distant dunes under the moonlight. Correction: the shadow on the second moon is clearly a small desert jumping mouse (kangaroo-mouse with long tail and big ears), not a rabbit.",
+  "caption": "Arrakis' natsky krones af to måner, hvoraf den ene bærer skyggen af den lille ørkenmus, Muad'Dib.",
+  "alt": "To måner over en mørk ørken, hvor den ene måne ligner en lille mus.",
+  "src": "afsnit/03-arrakis-og-fremen-1.webp"
+ },
+ "04-personerne#5": {
+  "heading": "Alia",
+  "skip": false,
+  "motif": "A mystical gouache-and-ink illustration depicting a vast, shadowed sietch sanctuary interior carved from dark reddish stone. A hooded female figure in deep blue, flowing robes stands with her back to the viewer, one hand resting on her abdomen. Before her, swirling clouds of glowing, rust-orange spice dust form a translucent, stylized vision of a slender adult figure suspended in a beam of surreal starlight filtering through a high cavern vent. Deep indigo shadows contrast with vibrant cinnamon-orange mist and soft luminescent blue accents, creating an eerie, prescient atmosphere evocative of a 1960s sci-fi paperback cover.",
+  "caption": "En hætteklædt kvinde i en grottesal, hvor orange krydderistøv danner et sløret syn af en fremtidig skikkelse.",
+  "alt": "En hætteklædt kvinde i en mørk hule overfor et lysende orange syn.",
+  "src": "afsnit/04-personerne-5.webp"
+ },
+ "04-personerne#4": {
+  "heading": "Fremenerne",
+  "skip": false,
+  "motif": "Deep inside a vast subterranean Fremen sietch carved out of dark basalt rock, cavernous arches cast heavy ink shadows over a gathered council. Stylized, cloaked figures clad in dark grey stillsuits and flowing robes stand near glowing turquoise water catchers. Swirls of burnt-orange spice dust hang in the cool cavern air, caught in thin beams of natural sunlight filtering down through high roof vents. A few figures turned slightly toward the viewer reveal faint, luminous blue-in-blue eyes beneath deep fabric hoods. The atmosphere is quiet, secret, and sacred, rich with retro 1960s sci-fi gouache textures, deep indigo shadows, ochre highlights, and bold ink linework.",
+  "caption": "Fremenerne samlet i mørket i en underjordisk sietch på Arrakis.",
+  "alt": "En underjordisk klippehule med hætteklædte fremener i dragter og lysende blå øjne.",
+  "src": "afsnit/04-personerne-4.webp"
+ },
+ "04-personerne#3": {
+  "heading": "Kejseren og hoffet",
+  "skip": false,
+  "motif": "A grand 1960s retro-futuristic imperial hall with soaring brutalist stone pillars and vast geometry. Deep in the background, a gilded throne sits elevated on a steep flight of marble stairs, bathed in a beam of harsh golden light. In the foreground, small stylized figures in dark veiled gowns and elaborate tall headpieces stand whispering together in deep shadow, while distant court guards in heavy ceremonial armor stand rigid along the monumental walls. Floating brass glow-globes cast soft pools of light across polished dark floors. Gouache and ink painting with dramatic chiaroscuro, rich gold, deep violet, and obsidian black tones.",
+  "caption": "Kejserens hof med skikkelser i tunge gevandter under det storslåede kejserlige palads' knejsende søjler.",
+  "alt": "En storslået tronsal med små tilslørede skikkelser og et gyldent sæde i baggrunden.",
+  "src": "afsnit/04-personerne-3.webp"
+ },
+ "04-personerne#2": {
+  "heading": "Hus Harkonnen",
+  "skip": false,
+  "motif": "A vast, cavernous hall on the industrial homeworld of Giedi Prime, rendered in high-contrast 1960s science-fiction book cover style using gouache and dark ink. Monolithic obsidian pillars with harsh geometric angles rise into dense shadows. High above a mirror-like black floor, a massive rounded silhouette of a floating figure hovers menacingly between faint globes of light. Below, tiny stylized guards in heavy angular armor stand at attention in rigid rows. The palette relies on stark monochrome whites, heavy ink blacks, and muted sickly green highlights, conveying cold tyrannical power.",
+  "caption": "Den svævende baron overskuer sine tropper i en monumental hall på den industrielle planet Giedi Prime.",
+  "alt": "En enorm svævende silhuet over små opstillede vagter i en mørk, stram tronsal.",
+  "src": "afsnit/04-personerne-2.webp"
+ },
+ "04-personerne#1": {
+  "heading": "Hus Atreides",
+  "skip": false,
+  "motif": "A dramatic high-angle view inside a cavernous stone council chamber of House Atreides. Heavy banners bearing a stylized red hawk emblem hang against cool teal walls. In the center of the room, several small, stylized figures in noble dark green uniforms stand around a glowing holographic table displaying a projection of the desert planet Arrakis. Deep gouache brushstrokes and sharp ink contour lines create a moody 1960s sci-fi aesthetic, with dramatic contrast between the shadowy, monolithic architecture and the warm orange-gold light reflecting off the central map projection.",
+  "caption": "Hus Atreides samlet omkring et lysende kortbord i et storslået stenkammer før afrejsen.",
+  "alt": "Et storslået stenkammer med atreidesbannere og små figurer omkring et lysende hologrambord.",
+  "src": "afsnit/04-personerne-1.webp"
+ },
+ "05-part-one-ankomsten#5": {
+  "heading": "Fælden lukker sig",
+  "skip": false,
+  "motif": "A shadow-drenched interior of a massive, industrial chamber on Giedi Prime. In the center, a heavy metallic map table projects a flickering orange light over dark architectural blueprints. Surrounding the table from behind and in heavy silhouette are three imposing Harkonnen officers in bulky black robes, alongside two taller, rigid Sardaukar commanders draped in ash-grey combat gear. Bold black ink shadows cut across rich gouache washes of deep plum, rust, and sickly olive green, capturing a cold, conspiratorial atmosphere of impending betrayal without revealing any face details.",
+  "caption": "Harkonnen-officerer og sardaukar-kommandører samles i dæmpet belysning omkring et lysende kort over Arrakis.",
+  "alt": "Mørke silhuetter af officersskikkelser omkring et orange lysende kortbord i et dunkelt rum.",
+  "src": "afsnit/05-part-one-ankomsten-5.webp"
+ },
+ "05-part-one-ankomsten#4": {
+  "heading": "Krydderihøsteren",
+  "skip": false,
+  "motif": "A massive, yellow-and-rust mechanical spice harvester is partially swallowed by a giant sand-burrowing worm emerging from towering orange sand dunes. The sandworm's ringed, cavernous mouth erupts from the sand beneath a cloud of glowing orange spice dust. In the turquoise sky above, two retro-futuristic ornithopters with delicate dragonfly wings hover near the collapsing machine. In the foreground, tiny stylized figures wearing hooded beige stillsuits hurry aboard an ornithopter's lowered ramp, escaping the vortex of sand. The composition uses dramatic gouache textures and deep ink outlines in a classic 1960s science-fiction book illustration style.",
+  "caption": "En enorm sandorm sluger krydderihøsteren, mens ornitoptere redder arbejderne ud af den orange støvsky.",
+  "alt": "En enorm sandorm sluger en maskine i det orange ørkensand.",
+  "src": "afsnit/05-part-one-ankomsten-4.webp"
+ },
+ "05-part-one-ankomsten#3": {
+  "heading": "Ankomsten",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction interior painted in rich gouache and ink. Inside a vast, cavernous stone council chamber in Arrakeen, harsh desert sunlight pours through high, narrow slit windows, casting long geometric shadows. In the center, a group of tall, stylized figures clad in formal dark cloaks gather around a massive polished black stone table. Standing opposite them, a solitary figure in a dusty, hooded desert stillsuit leans over the table. A tiny glistening droplet resting on the dark surface becomes the focal point under a beam of amber light. The mood is tense and ceremonial, rendered with bold mid-century brushstrokes and textured ink lines.",
+  "caption": "Fremen-lederen Stilgar tilbyder hertugens råd sin mest dyrebare gave: vand spyttet på det massive stenbord.",
+  "alt": "Hætteklædt mand står ved et stort stenbord i en solbelyst stensal.",
+  "src": "afsnit/05-part-one-ankomsten-3.webp"
+ },
+ "05-part-one-ankomsten#2": {
+  "heading": "Gom jabbar",
+  "skip": false,
+  "motif": "An atmospheric interior scene rendered in rich 1960s sci-fi book cover gouache and ink. In a stone-walled chamber with tall, narrow windows, a small young figure sits with his back partially turned, his hand inserted into a matte-black metallic cube resting on a carved pedestal. Looming over him is an imposing figure clad in voluminous, shadowy black robes and a thick face-concealing veil. The tall figure holds a delicate, needle-sharp golden pin close to the youth's neck. A faint, fiery orange glow bleeds from the slit of the black box, casting dramatic long shadows across the cold floor tiles.",
+  "caption": "Paul anbringer sin hånd i den sorte boks under den tilslørede Pastor Moders overvågning.",
+  "alt": "En dreng har hånden i en sort boks, mens en tilsløret skikkelse holder en nål.",
+  "src": "afsnit/05-part-one-ankomsten-2.webp"
+ },
+ "05-part-one-ankomsten#1": {
+  "heading": "Kejserens ordre",
+  "skip": false,
+  "motif": "A high-angle view of a grand stone landing terrace on Caladan, carved into coastal cliffs above a churning emerald ocean under a brooding, stormy sky. A massive, gleaming gold and obsidian imperial shuttle with sharp geometric fins rests on the wet flagstones. A formal procession of tiny, stylized figures in elongated indigo and bronze robes walks along a carpet towards a tall archway of the fortress. Deep gouache brushstrokes capture the sea mist, while crisp ink linework highlights the retro-futuristic architectural angles and banners, evoking a 1960s science-fiction book cover.",
+  "caption": "En kejserlig udsending ankommer til Caladans kystslot for at overdrage ordren om Arrakis.",
+  "alt": "Et guldfarvet rumskib landet på en våd stenterrasse ved et mørkt hav.",
+  "src": "afsnit/05-part-one-ankomsten-1.webp"
+ },
+ "06-part-one-forraederiet#6": {
+  "heading": "Mødet med fremenerne",
+  "skip": false,
+  "motif": "A shadowy, cavernous rock basin under a violet night sky illuminated by two pale moons. In the center, two small, anonymous figures clad in bulky grey stillsuits face each other in a ritual duel, white crysknives glinting in the moonlight. Surrounding them in a tight circle are numerous cloaked Fremen figures seen from behind and in deep profile, their faces hidden beneath dark hoods where only faint indigo-blue eyes glow. Fine trails of orange spice dust float in the still desert air around the rocks. Thick black ink line-work frames the towering canyon walls, evoking a dramatic mid-century science-fiction paperback atmosphere.",
+  "caption": "Paul i sin første duel på liv og død mod fremen-krigeren Jamis i kløftens skygger.",
+  "alt": "Silhuetter af to krigere i en knivduel omringet af hætteklædte fremenere i natten.",
+  "src": "afsnit/06-part-one-forraederiet-6.webp"
+ },
+ "06-part-one-forraederiet#5": {
+  "heading": "Syner i teltet",
+  "skip": false,
+  "motif": "Inside a translucent conical survival tent pitched among dark jagged desert rocks under a deep night sky, two hooded figures sit in silhouette. Golden-orange spice dust glimmers and swirls softly within the tent's glowing interior, illuminating their shadowed forms. Floating spectral visions drift through the dark canvas walls: phantom banners of deep green and black waving against a star-filled cosmos, accompanied by ghostly marching legions with raised spears. Bold gouache brushstrokes in navy, ochre, and deep olive green, combined with heavy 1960s science-fiction book cover ink hatching, capture the tense atmosphere of destiny, anger, and foresighted revelation.",
+  "caption": "I et lille ørkentelt ser Paul synet af en fremtidig hellig krig under Atreides' grønne og sorte faner.",
+  "alt": "Et lystelt i natten med glødende krydderistøv og synet af grønne og sorte faner.",
+  "src": "afsnit/06-part-one-forraederiet-5.webp"
+ },
+ "06-part-one-forraederiet#4": {
+  "heading": "Duncan og Kynes",
+  "skip": false,
+  "motif": "A 1960s sci-fi gouache-and-ink painting depicting a dramatic desert scene at twilight. In the immediate foreground, seen from behind, a small stylized figure in a beige desert robe kneels in the golden sand, placing a metallic rhythmic thumper into the ground. In the background, an enormous, stylized sandworm violently breaches the sandy ridge, its round tooth-lined maw emerging into a swirling cloud of orange-cinnamon spice dust. Farther away, tiny geometric figures clad in dark grey armor stumble backwards in panic. The sky above is deep twilight indigo with two pale moons, painted with expressive ink linework and textured gouache washes.",
+  "caption": "En hætteklædt skikkelse slår en dunker i sandet, mens en kæmpe sandorm bryder frem i skumringen.",
+  "alt": "En kæmpe sandorm stiger op af sandet foran en lille hætteklædt figur i skumringen.",
+  "src": "afsnit/06-part-one-forraederiet-4.webp"
+ },
+ "06-part-one-forraederiet#3": {
+  "heading": "Ud i ørkenen",
+  "skip": false,
+  "motif": "A dim, subterranean research chamber carved from rough desert rock, lit by softly glowing amber lanterns and retro-futuristic brass moisture condensers. In the foreground, stylized hooded figures in shadowy Fremen robes watch from the side. In the center, a slender, young figure seen from behind fastens the intricate tubing and buckles of an organic, dark grey stillsuit with natural expertise. Swirls of spice dust drift through atmospheric light beams from high vents. The 1960s pulp sci-fi aesthetic features heavy ink linework, saturated ochre and deep indigo tones, and painterly gouache textures detailing the survival gear and rugged stone walls.",
+  "caption": "Paul tilpasser sin stilldragt perfekt i Liet Kynes' skjulte forskningsstation i ørkenen.",
+  "alt": "En slank figur i en mørk stilldragt i en underjordisk forskningsstation af sten.",
+  "src": "afsnit/06-part-one-forraederiet-3.webp"
+ },
+ "06-part-one-forraederiet#2": {
+  "heading": "Angrebet",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction book cover night scene depicting the assault on the Arrakeen citadel. Massive, monolithic dark dropships descend from an indigo sky filled with fiery orange explosions and green energy beams. Below, the massive, brutalist stone ramparts of the desert palace are enveloped in rising smoke and flickering light. In the lower foreground, small, anonymous stylized figures in silhouette run along the high walls amidst beams of light. The composition emphasizes towering scale, geometric architecture, and retro-futuristic violence without gore, painted in rich gouache textures and sharp ink outlines.",
+  "caption": "Harkonnen-skibe angriber Arrakeens massive stenfæstning om natten i et hav af ild og røg.",
+  "alt": "Monolitiske rumskibe angriber en belyst ørkenfæstning om natten.",
+  "src": "afsnit/06-part-one-forraederiet-2.webp"
+ },
+ "06-part-one-forraederiet#1": {
+  "heading": "Dr. Yueh",
+  "skip": false,
+  "motif": "Inside the cavernous, brutalist stone interior of the Arrakeen palace at night, a stark desk sits in dramatic shadow beneath a single glowing yellow orb. Resting on the cold stone surface is an open survival pack alongside a tiny silver poison tooth, rendered in rich gouache textures and sharp ink linework. Through a towering geometric archway in the background, dark retro-futuristic warships with glowing orange thrusters descend through the night sky toward the distant city. The atmosphere is quiet and tragic, using mid-century sci-fi aesthetics with bold blocky shadows, muted ochre walls, and stark deep-blue darkness.",
+  "caption": "Et overlevelsessæt og den falske gifttand ligger klar i paladset, mens fjendtlige skibe ankommer i natten.",
+  "alt": "Et overlevelsessæt og en gifttand på et bord i et palads med rumskibe udenfor.",
+  "src": "afsnit/06-part-one-forraederiet-1.webp"
+ },
+ "07-part-two-blandt-fremen#6": {
+  "heading": "Gurney vender tilbage",
+  "skip": false,
+  "motif": "A dramatic 1960s sci-fi gouache and ink painting set inside a shadowy, amber-lit canyon on Arrakis. A heavy, treaded spice-smuggler crawler machine sits disabled, venting clouds of glowing orange melange dust into the twilight air. In the foreground, two small figures in bulky gray stillsuits and draped desert hoods grasp each other's forearms in an emotional reunion, their faces completely shadowed by hoods and rebreathers. Other hooded Fremen warriors emerge from the surrounding ink-hatched sandstone cliffs. The atmosphere is charged with warm ochres, deep violet shadows, and vivid orange dust particles.",
+  "caption": "Paul og Gurney genforenes i en stejl kløft under et bagholdsangreb på en krydderismugler.",
+  "alt": "To tilslørede skikkelser tager hinandens hænder i en støvet klippekløft ved et køretøj.",
+  "src": "afsnit/07-part-two-blandt-fremen-6.webp"
+ },
+ "07-part-two-blandt-fremen#5": {
+  "heading": "Kejseren og Irulan",
+  "skip": false,
+  "motif": "Inside a colossal, sunlit marble hall on the imperial world of Kaitain, towering geometric archways open to pristine terraced gardens under a pale sky. A solitary, slender figure in an intricate, flowing ivory robe sits at a massive obsidian desk, seen from behind. She holds a thin metallic stylus over a glowing, translucent ledger device, recording secret royal entries. Shadows stretch long across the polished floor, emphasizing solitude and political intrigue. The palette features cool blues, rich creams, and deep charcoal gouache washes with delicate black ink line work, evoking a mid-century sci-fi paperback aesthetic.",
+  "caption": "Prinsesse Irulan nedskriver sine tanker i kejserpaladsets enorme haller på Kaitain.",
+  "alt": "En slank figur i hvid robe sidder ved et stort skrivebord i et palads.",
+  "src": "afsnit/07-part-two-blandt-fremen-5.webp"
+ },
+ "07-part-two-blandt-fremen#4": {
+  "heading": "Feyd-Rautha",
+  "skip": false,
+  "motif": "A stark retro-futuristic arena under a black sun on a monochromatic world. Towering, brutalist obsidian structures stretch upwards, casting harsh, high-contrast shadows. From a low-angle perspective behind a solitary, armored gladiator figure holding a slender blade, we look out into a vast geometric amphitheater filled with dense, stylized crowds. A ghostly white sun hangs in a pitch-black sky, illuminating the stark architecture in sharp black-and-white tones. Heavy ink outlines and smooth gouache washes create a cold, menacing atmosphere, emphasizing the cruel power and gladiatorial grandeur of the Harkonnen homeworld.",
+  "caption": "En gladiatorsilhuet står i en enorm, monokrom arena under en sort sol på Harkonnernes hjemplanet.",
+  "alt": "Monokrom arena under en sort sol med en silhuet af en gladiator.",
+  "src": "afsnit/07-part-two-blandt-fremen-4.webp"
+ },
+ "07-part-two-blandt-fremen#3": {
+  "heading": "Usul og Muad'Dib",
+  "skip": false,
+  "motif": "A dynamic mid-range gouache-and-ink painting showing a stylized Fremen figure in a dark slate-grey stillsuit scaling the massive ringed flank of an enormous sandworm. The figure, seen from behind, uses twin metal maker-hooks to leverage open a fleshy segment of the creature's thick, sand-dusted hide. Swirling clouds of orange spice dust envelope the giant ribbed body as it surges upward through dramatic golden sand dunes. Deep ink shading and vibrant washes of turquoise, ochre, and vermilion create a retro 1960s sci-fi atmosphere, emphasizing the vast scale of the desert beast.",
+  "caption": "Paul bestiger sin første kæmpemæssige sandorm ved hjælp af fremenernes skaberkroge i ørkenen.",
+  "alt": "En fremen-figur klatrer op ad en enorm sandorm i et gyldent ørkenlandskab.",
+  "src": "afsnit/07-part-two-blandt-fremen-3.webp"
+ },
+ "07-part-two-blandt-fremen#2": {
+  "heading": "Livets Vand",
+  "skip": false,
+  "motif": "Inside a cavernous sietch sanctuary carved from bedrock, an ornate glass vessel rests upon a stone altar, filled with luminous turquoise fluid—the Water of Life. Silhouetted against flickering oil lamps, a veiled female figure in flowing ceremonial robes reaches towards the sacred chalice. Surrounding the altar in deep shadow, small hooded Fremen acolytes stand in silence, their eyes glowing faintly blue in the gloom. Wisps of blue vapor and orange spice dust swirl around the altar, creating a surreal mystical atmosphere in deep gouache tones of ultramarine, indigo, and warm amber.",
+  "caption": "En tilsløret kvinde står ved et alter med den lysende væske i sietchens dunkle helligdom.",
+  "alt": "En tilsløret skikkelse over for en lysende krukke i en mørk klippehelligdom.",
+  "src": "afsnit/07-part-two-blandt-fremen-2.webp"
+ },
+ "07-part-two-blandt-fremen#1": {
+  "heading": "Sietch Tabr",
+  "skip": false,
+  "motif": "Deep inside a vast subterranean cavern carved from warm orange sandstone, a subterranean water basin stretches out beneath massive ancient arches. Soft turquoise illumination glows from beneath the mirror-like surface of the sacred reservoir, casting shimmering ripples across the high rock vault above. On a narrow stone bridge over the water, several small, stylized figures in shadowed, dark-brown stillsuits gather in conversation. Their faces are hidden beneath deep cowls, with only faint, luminescent blue eyes visible in the dim light. Gouache textures create rich dry-brush tones of rust-orange rock and deep cyan shadows, framed by bold retro 1960s sci-fi ink line work.",
+  "caption": "Et hemmeligt vandreservoir dybt inde i Sietch Tabrs klipper, hvor fremenerne samles i skyggerne.",
+  "alt": "En underjordisk klippehule med et blåt vandreservoir og hætteklædte skikkelser.",
+  "src": "afsnit/07-part-two-blandt-fremen-1.webp"
+ },
+ "08-part-two-den-hellige-krig#6": {
+  "heading": "Den hellige krig",
+  "skip": false,
+  "motif": "A dramatic twilight desert scene painted in vibrant 1960s gouache hues. In the foreground, a slender mechanical thumper device is driven deep into a high dune, its metallic rhythmic hammer pulsing against glowing orange sand. A solitary, hooded Fremen figure clad in a dark, weathered stillsuit stands nearby, seen from behind as they watch a colossal sandorm erupt from the distant sands. The colossal worm rises like a mountain against a deep purple twilight sky filled with swirls of orange spice dust. In the upper sky, tiny geometric warships scatter into the atmosphere, leaving vibrant trails of exhaust.",
+  "caption": "En enlig fremen kalder en gigantisk sandorm til sig i ørkenens skumring, mens krigen begynder.",
+  "alt": "En hætteklædt figur står foran en kæmpemæssig sandorm i et orange ørkenlandskab.",
+  "src": "afsnit/08-part-two-den-hellige-krig-6.webp"
+ },
+ "08-part-two-den-hellige-krig#5": {
+  "heading": "Duellen",
+  "skip": false,
+  "motif": "A 1960s sci-fi book cover style gouache-and-ink painting depicting a high-stakes duel in a vast, brutalist imperial hall. High geometric pillars frame a polished stone floor, reflecting harsh golden sunlight streaming through high slitted windows. In the center, two small, stylized figures are caught in dynamic silhouette mid-combat, their thin blades drawn. On an elevated dais in the background, shadowed figures in ornate robes and hooded Fremen warriors stand watching in tense silence. The palette features deep rust, stark black ink shadows, and ochre highlights, capturing an atmosphere of ancient royal drama and lethal tension.",
+  "caption": "To silhuetter duellerer med knive på et blankt stengulv i en enorm tronsal foran stumme tilskuere.",
+  "alt": "To små figurer i drabelig knivduel midt i en kæmpe, solbelyst tronsal.",
+  "src": "afsnit/08-part-two-den-hellige-krig-5.webp"
+ },
+ "08-part-two-den-hellige-krig#4": {
+  "heading": "Slaget om Arrakeen",
+  "skip": false,
+  "motif": "A high-contrast gouache and ink composition in 1960s sci-fi book cover style depicting the catastrophic breach of a towering stone ridge. A jagged fissure splits the colossal mesa wall, surrounded by billows of swirling ochre and violet dust from a howling sandstorm. Giant, segmented sandworms emerge through the shattered opening, their massive cylindrical bodies looming over tiny, dark figures of fleeing soldiers below. Retro-futuristic imperial transport ships lie half-buried and broken in the sand. Bold black ink outlines, textured brushwork, and vivid orange spice hues capture the chaotic turn of battle.",
+  "caption": "Fremenerne bryder igennem Skjoldvæggen på kæmpemæssige sandorme under en voldsom sandstorm.",
+  "alt": "Gigantiske sandorme bryder igennem en klippedal i en gylden sandstorm.",
+  "src": "afsnit/08-part-two-den-hellige-krig-4.webp"
+ },
+ "08-part-two-den-hellige-krig#3": {
+  "heading": "Krigsrådet",
+  "skip": false,
+  "motif": "A vast, cavernous subterranean council hall carved into warm ochre rock, painted in rich gouache with heavy ink outlines. On a high stone podium stands a small, hooded figure in dark Stillsuit robes with arms raised high. Below, a dense crowd of stylized Fremen figures, their eyes glowing with vivid cobalt-blue melange intensity, reach upwards in feverish devotion. Orange spice-smoke drifts through dramatic light shafts. In the immediate foreground, shadowed by a massive carved pillar, a lone female figure stands rigid, looking on from behind with a hesitant stance, captured in a classic 1960s retro science-fiction illustration composition.",
+  "caption": "Paul taler til det fremenske krigsråd i den underjordiske grotte, mens forsamlingen med lysende blå øjne jubler.",
+  "alt": "En hætteklædt skikkelse taler til en stor forsamling i en mørk klippehule.",
+  "src": "afsnit/08-part-two-den-hellige-krig-3.webp"
+ },
+ "08-part-two-den-hellige-krig#2": {
+  "heading": "Livets Vand",
+  "skip": false,
+  "motif": "A 1960s science-fiction book cover illustration rendered in rich gouache and heavy black ink. Inside a dimly lit subterranean sietch cavern, a reclining robed figure rests on a raised geometric stone slab. Around the altar, small, hooded Fremen figures in dark stillsuits stand in silent vigil. In the sharp foreground, an intricate ceramic vial filled with glowing azure liquid sits beside a carved stone basin, illuminating the surrounding stone with bright blue light. Swirling orange spice dust floats through the cavern air, creating striking contrasts of indigo shadow and vibrant neon hues. The atmosphere is mystical, heavy, and profound.",
+  "caption": "I sietchens mørke ritualkammer hviler en kappeklædt figur på et stenalter, omgivet af glødende blå væske og tavse skikkelser.",
+  "alt": "En kappeklædt skikkelse ligger på et stenalter i en hule fyldt med blåt lys.",
+  "src": "afsnit/08-part-two-den-hellige-krig-2.webp"
+ },
+ "08-part-two-den-hellige-krig#1": {
+  "heading": "Sietch Tabr falder",
+  "skip": false,
+  "motif": "A 1960s sci-fi gouache-and-ink illustration depicting the sudden destruction of a hidden desert sanctuary. In the background, massive jagged rock formations crack open under violent explosions of yellow and magenta fire as heavy, bulbous Harkonnen war-machines hover in a smoky twilight sky. Thick plumes of dark ink-drawn smoke billow into the atmosphere. In the lower foreground, small, hooded Fremen figures in dust-colored stillsuits hurry away across dark orange sand dunes, their blue-within-blue eyes glinting faintly in the shadows. The atmosphere is apocalyptic and urgent, painted with rich gouache textures and dramatic linework.",
+  "caption": "Sietch Tabr ødelægges af Harkonnernes luftangreb, mens overlevende fremener flygter mod syd over sandet.",
+  "alt": "En bombeangrebet klippehule i ørkenen med flygtende, hætteklædte silhuetter i forgrunden.",
+  "src": "afsnit/08-part-two-den-hellige-krig-1.webp"
+ },
+ "09-bog-og-film#6": {
+  "heading": "Slutningen",
+  "skip": false,
+  "motif": "A 1960s science-fiction gouache-and-ink illustration depicting a dramatic parting of paths in Arrakis. Inside a cavernous, brutalist palace hall of golden stone, two stylized silhouette figures in elaborate imperial regalia stand together in deep shadow near an ornate metal throne. Framing the scene is a massive, towering arched gateway opening out onto the blazing orange desert outside. In the far distance beyond the arch, a single small, hooded figure wearing a dusty stillsuit walks away alone into the vast, wind-swept sand dunes. Swirling spice dust glints in the harsh double sunlight, casting long, stark shadows across the sand and stone floor.",
+  "caption": "En enkelt skikkelse vandrer alene ud i ørkenen, mens kejserpaladsets skygger kastes over sandet.",
+  "alt": "En hætteklædt skikkelse går alene ud i ørkenen væk fra et monumentalt palads.",
+  "src": "afsnit/09-bog-og-film-6.webp"
+ },
+ "09-bog-og-film#5": {
+  "heading": "Feyd-Rautha og Irulan",
+  "skip": false,
+  "motif": "A split 1960s sci-fi gouache composition contrasting royal intellect and brutal combat. On the right, inside an opulent imperial vault, a small hooded female figure in flowing golden robes stands before a massive open journal, taking notes near tall brass columns and intricate stargazing spheres. On the left, a stark, starkly monochromatic amphitheater carved into black volcanic rock looms under a pale monochrome sun. In the dusty arena floor far below, tiny stylized gladiatorial figures stand face-to-face with drawn blades. Heavy ink cross-hatching and textured gouache washes highlight the dual themes of written historical record and violent martial spectacle.",
+  "caption": "Prinsesse Irulans kronik og en fjern gladiatorarena i et kontrastfyldt 60'er sci-fi motiv.",
+  "alt": "En hætteklædt figur ved et stort manuskript overfor en sort-hvid arena.",
+  "src": "afsnit/09-bog-og-film-5.webp"
+ },
+ "09-bog-og-film#4": {
+  "heading": "Personer, der er ændret eller væk",
+  "skip": false,
+  "motif": "A grand retro-futuristic imperial hall with towering geometric arches and long indigo shadows stretching across a polished stone floor. In the foreground, a low marble table holds an open leather-bound folio with blank parchment pages and a small brass hourglass spilling glowing orange spice dust. In the background, two small, stylized figures stand in shadow: a hooded Bene Gesserit lady in flowing dark robes and a Mentat advisor in a high-collared tunic standing near a brass computing console with glowing dials. The atmosphere is tense and mysterious, rendered in rich gouache textures of ochre, teal, and glowing orange.",
+  "caption": "Figurer i skyggerne af et storslået palads på Arrakis, hvor skæbner og fortællinger ændres.",
+  "alt": "En storslået paladshal i skygger med små silhuetter af rådgivere og en Bene Gesserit.",
+  "src": "afsnit/09-bog-og-film-4.webp"
+ },
+ "09-bog-og-film#3": {
+  "heading": "Baronens død",
+  "skip": false,
+  "motif": "In a grand, shadowy throne room of Arrakeen palace, brutalist obsidian architecture looms overhead under harsh, angular light. A massive, floating silhouette of the Baron in heavy suspended robes hovers near a fallen heraldic banner. Below, two small, stylized figures approach the shadowy form from behind: a tiny, shrouded child holding a gleaming slender needle, and a taller hooded figure in a dark Fremen stillsuit with a drawn blade. Glowing orange spice dust floats through shafts of green-tinted light, creating an atmospheric, tense mood reminiscent of a classic 1960s pulp science-fiction cover with rich ink lines and textured gouache washes.",
+  "caption": "Baron Harkonnens skæbne i tronsalen, hvor både den lille Alia og Paul står over for ham.",
+  "alt": "En svævende skyggeagtig baron i en tronsal med to hætteklædte skikkelser foran sig.",
+  "src": "afsnit/09-bog-og-film-3.webp"
+ },
+ "09-bog-og-film#2": {
+  "heading": "Tiden",
+  "skip": false,
+  "motif": "Deep inside a cavernous Fremen sietch cut from red sandstone, soft glowing orange lanterns illuminate an intimate underground chamber. A hooded figure in a dark stillsuit stands quietly from behind beside a tiny carved stone cradle resting on woven spice-fiber carpets. Shadowy archways lead into subterranean halls where stylized figures move in silence. Above the alcove, an abstract relief depicting two moons and an hourglass motif is etched into the rough cave wall. The composition uses rich gouache textures, deep ink shadows, and warm terracotta tones to evoke the quiet passage of years deep within the rock.",
+  "caption": "Et stille hjørne i sietchen, hvor tiden måles i stjerners gang og slægtleds fødsel dybt under sandet.",
+  "alt": "En klippehule med en udskåret vugge og en tilhyllet figur i dæmpet belysning.",
+  "src": "afsnit/09-bog-og-film-2.webp"
+ },
+ "09-bog-og-film#1": {
+  "heading": "Chani",
+  "skip": false,
+  "motif": "A 1960s sci-fi book cover illustration in gouache and black ink. At dusk on Arrakis, under twin pale moons, a solitary hooded Fremen figure in a worn, dusty stillsuit walks away into the foreground, turning her back on a distant spectacle. In the midground, a massive crowd of stylized, shadowed figures kneels on a high sand dune, facing a looming, radiant emblem framed by glowing orange spice dust. The departing figure's head is slightly turned, revealing a glimpse of luminous blue eyes beneath her deep cowl. Deep indigo skies, fiery orange dust clouds, and heavy inked textures capture a dramatic contrast of faith and doubt.",
+  "caption": "En enlig Fremen-skikkelse vender ryggen til en knælende skare under Arrakis' dobbelte måner.",
+  "alt": "En hætteklædt skikkelse går væk fra en stor knælende menneskemængde i ørkenen.",
+  "src": "afsnit/09-bog-og-film-1.webp"
+ },
+ "10-part-three#6": {
+  "heading": "Det skal du huske",
+  "skip": false,
+  "motif": "A 1960s science-fiction book cover gouache-and-ink illustration depicting the fracture of Bene Gesserit control. In a dark, brutalist stone hall, small hooded Sisterhood figures in heavy black robes stand around a glowing glass basin filled with iridescent orange spice dust. Above them, a massive wall fresco shows a stylized, blank-faced silhouette stepping out of an intricate spiderweb of golden threads. Orange-cinnamon spice mist drifts through the cool blue shadows of the hall, catching dramatic highlights. Through a towering arched window, the distant burning sands of Arrakis gleam under twin moons, emphasizing the vast reach of the uncontrolled Kwisatz Haderach.",
+  "caption": "Bene Gesserits skæbnesvangre tab af kontrol over Kwisatz Haderach og den dyrebare krydderi-magt.",
+  "alt": "Hætteklædte skikkelser i en mørk stensal omkring en lysende skål med orange krydderi.",
+  "src": "afsnit/10-part-three-6.webp"
+ },
+ "10-part-three#5": {
+  "heading": "Premieren",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "10-part-three#4": {
+  "heading": "Nye ord",
+  "skip": false,
+  "motif": "A mysterious laboratory of the Bene Tleilax rendered in rich 1960s sci-fi gouache and ink. Cylindrical glass tanks filled with translucent amber liquid glow softly in a cavernous, darkened chamber. Inside the tanks, vague, motionless human silhouettes float in suspended animation. On a high metal catwalk in the foreground, small hooded figures wearing dark, voluminous robes observe the glowing vats from behind. Complex glass conduits and brass-fitted valves wind through the shadowy room, emphasizing retro-futuristic biotechnology. The atmosphere is quiet, secret, and unsettling, evoking the uncanny lore of genetic manipulation, gholas, and shape-shifting Face Dancers.",
+  "caption": "Et hemmeligt laboratorium hos Bene Tleilax, hvor kropstanke og genetiske skabelser udvikles i mørket.",
+  "alt": "Mørkt laboratorium med lysende glassylindere, der indeholder menneskelige skikkelser.",
+  "src": "afsnit/10-part-three-4.webp"
+ },
+ "10-part-three#3": {
+  "heading": "Rollelisten",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "10-part-three#2": {
+  "heading": "Mange år senere",
+  "skip": false,
+  "motif": "In a cavernous, brutalist palace chamber with towering stone pillars and cold geometric shadows, a secret circle of hooded conspirators stands around a glowing blue-and-orange holomap of the cosmos. The figures wear long, stylized cloaks of dark green, black, and deep indigo, their faces obscured beneath deep hoods. Above them on an elevated stone balcony, a lonely small figure wrapped in a dark regal cloak with a long trailing mantle looks down from behind into the misty depths of the hall. Deep indigo and rust-orange gouache tones dominate, with heavy black ink crosshatching creating a mysterious 1960s sci-fi aesthetic filled with high contrast and looming architecture.",
+  "caption": "En skummelt belyst sal, hvor tilslørede skikkelser samles i skyggerne under kejserens fjerne blik.",
+  "alt": "Hætteklædte skikkelser samlet omkring et glødende kort i en mørk stensal.",
+  "src": "afsnit/10-part-three-2.webp"
+ },
+ "10-part-three#1": {
+  "heading": "Bogen bag filmen",
+  "skip": false,
+  "motif": "A 1960s sci-fi book cover style gouache-and-ink painting depicting a cavernous imperial throne room carved from dark, angular stone. A massive, stylized golden throne sits empty at the top of a towering flight of polished steps. At the base of the stairs, a tiny hooded figure in dark robes stands alone, casting a long, black shadow across the grand tiled floor. Sunlight streams through tall, narrow window slits, illuminating floating orange spice dust in the air. Rich emerald green shadows and deep violet tones contrast with ink linework, capturing a heavy mood of power, isolation, and political intrigue.",
+  "caption": "En ensom skikkelse i mørke kapper står foran en enorm, tom guldtrone i en mørk stensal.",
+  "alt": "En lille tildækket skikkelse kaster en lang skygge i en gigantisk tronsal.",
+  "src": "afsnit/10-part-three-1.webp"
+ },
+ "11-klar-til-biografen#4": {
+  "heading": "Efter filmen",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "11-klar-til-biografen#3": {
+  "heading": "Gode råd til biografturen",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "11-klar-til-biografen#2": {
+  "heading": "De vigtigste spørgsmål",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "11-klar-til-biografen#1": {
+  "heading": "Hele historien på fem minutter",
+  "skip": false,
+  "motif": "A dramatic gouache-and-ink composition in 1960s sci-fi book cover style depicting the epic climax on Arrakis. A broken, jagged rock wall reveals a swirling spice storm, through which immense, armored sandworms burst from the desert floor. Above the orange-hued dust clouds, sleek dragonfly-like ornithopters dart beneath towering, needle-shaped starships lifting off toward space. In the dark foreground shadow, a tight group of anonymous Fremen warriors in draped grey stillsuits and dark hoods stand with their backs turned, gazing up at the grand exodus. The palette features deep indigo night, vibrant cinnamon orange dust, and faded ochre textures with bold ink outlines.",
+  "caption": "Fremen-krigere ser de store rumskibe stige mod rummet over Arrakis' støvfyldte ørkenlandskab.",
+  "alt": "Sci-fi maleri i 1960'er-stil af rumskibe og sandorme i et orange ørkenlandskab.",
+  "src": "afsnit/11-klar-til-biografen-1.webp"
+ }
+}

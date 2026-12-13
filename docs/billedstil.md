@@ -18,4 +18,4 @@ Tegnet som SVG i `docs/kilder/` (`forside.svg`, `ikon.svg`): klitter i solnedgan
 
 ## Hvis vi laver flere billeder
 
-`tools/billeder/` er kopieret fra Maya og laver billeder med Gemini ud fra et stilark. Før de bruges til Dune: lav et stilark i en egen stil (fx radering/træsnit i sand, rust og blåt), skriv stilen ind i `tools/billeder/skabelon.txt` og prompten i `afsnit.py`, og giv brugeren et overslag (Pro Image ≈ 1 kr. pr. billede). Ingen genkendelige skuespillere, ingen kopier af filmenes scener eller plakater.
+`tools/billeder/` laver billeder med Gemini ud fra stilarket `content/dune/media/stil/dune-stilark.webp`: gouache og tusch som et science fiction-bogomslag fra 1960'erne, palet af sand, krydderi-orange, rust og indigo, papirkant og en tynd rustfarvet ramme. Stilen står i `tools/billeder/skabelon.txt`, motiv-prompten i `afsnit.py`. Mennesker er små, stiliserede eller hætteklædte skikkelser – ingen genkendelige skuespillere, ingen kopier af filmenes scener eller plakater, ingen spoilers. Giv brugeren et overslag før større kørsler (Pro Image ≈ 1 kr. pr. billede).
