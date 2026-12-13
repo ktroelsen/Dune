@@ -57,7 +57,7 @@ netop de navne.
 | `SIMPLY_WEBDEPLOY_URL` | `kaspert.dk` | Serveren, msdeploy forbinder til (`https://<url>:8172/msdeploy.axd`). Uden `https://` og port. |
 | `SIMPLY_WEBDEPLOY_SITE` | `dune.kaspert.dk` | **IIS-sitet, der overskrives.** Det er denne, der afgør, hvor appen lander. |
 | `SIMPLY_WEBDEPLOY_USERNAME` | (fra Simply) | Web Deploy-login |
-| `SIMPLY_WEBDEPLOY_PASSEORD` | (fra Simply) | Web Deploy-adgangskode (stavet med E) |
+| `SIMPLY_WEBDEPLOY_PASSWORD` | (fra Simply) | Web Deploy-adgangskode (i Dune stavet normalt – i Maya hedder den `…PASSEORD`) |
 | `GOOGLE_TTS_API_KEY` | `AIza…` | Google Chirp 3 HD-stemmen. Valgfri – uden den tilbydes kun enhedens stemme. |
 | `GEMINI_API_KEY` | `AIza…` | Billedgenkendelse (Gemini). Valgfri. |
 | `CLAUDE_CODE_0AUTH_TOKEN` | fra `claude setup-token` | Kun `claude.yml` (`@claude`). Stavet med nul. Kan ikke bruges af appen. |
