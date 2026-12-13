@@ -78,5 +78,45 @@
   "caption": "En mentat studerer stjernekort og skriftruller ved et skrivebord med safosaft, mens ødelagte tandhjul ligger i skyggen.",
   "alt": "En kådeklædt mentat sidder ved et skrivebord med røde glasflasker og stjernekort.",
   "src": "afsnit/02-universet-1.webp"
+ },
+ "03-arrakis-og-fremen#5": {
+  "heading": "Kolonisterne",
+  "skip": false,
+  "motif": "A colossal, angular spice harvester with heavy iron treads and rusted metallic plating dominates the mid-ground, churning up brilliant orange spice dust into the pale amber atmosphere. Dark exhaust billows from high smoke stacks against a sickly yellow sky. In the foreground, shadowed in the rocky crevice of a mesa, small hooded Fremen figures stand together, silently watching the massive industrial machine strip the desert floor. In the far distance, heavy brutalist fortresses rise from the dunes under two faint moons, capturing decades of oppressive planetary exploitation.",
+  "caption": "En enorm industrialiseret krydderihøster spreder orange støv, mens tavse fremenere iagttager udnyttelsen af deres planet.",
+  "alt": "En stor maskine høster krydderi i ørkenen under iagttagelse af hætteklædte skikkelser.",
+  "src": "afsnit/03-arrakis-og-fremen-5.webp"
+ },
+ "03-arrakis-og-fremen#4": {
+  "heading": "Profetien",
+  "skip": false,
+  "motif": "A vast subterranean Fremen cavern lit by shafts of golden sunlight piercing down through narrow rock fissures above. Fine orange spice dust floats suspended in the light beams. Deep in the background, towering sandstone walls are carved with ancient, stylized celestial symbols and veiled figures. In the midground, a group of dark, hooded Fremen in worn stillsuits kneel in deep shadows, their eyes subtly glowing with vibrant spice-blue light. In silhouette against a bright light shaft stands a mysterious, tall veiled Bene Gesserit figure in flowing black robes, placing a hand on a smaller hooded youth beside her. Retro 1960s sci-fi gouache style with deep cobalt blue and warm ochre tones.",
+  "caption": "Fremener knæler i en underjordisk hule foran en sløret Bene Gesserit-skikkelse og en ung udvalgt.",
+  "alt": "Hætteklædte skikkelser i en underjordisk grotte med udskårne stensymboler og stråler af orange støv.",
+  "src": "afsnit/03-arrakis-og-fremen-4.webp"
+ },
+ "03-arrakis-og-fremen#3": {
+  "heading": "Fremenerne",
+  "skip": false,
+  "motif": "A vast subterranean sietch cavern painted in rich gouache tones of dusty amber and deep indigo. High natural rock arches frame a huge, quiet underground water reservoir that reflects dim light. Small, stylized Fremen figures wearing dark, hooded stillsuits with face coverings stand along stone catwalks and narrow ledges near the water's edge, tending to the sacred water reserves. In the dramatic foreground, a shadowed hand holds a curved, milky-white crysknife made from a giant sandworm's tooth, catching a sharp glint of light. Tiny specks of luminescent orange spice dust float in the cooler air of the underground sanctuary.",
+  "caption": "Fremener i en underjordisk sietch samlet ved et skjult vandbassin dybt inde i Arrakis' klipper.",
+  "alt": "Hætteklædte figurer ved et underjordisk vandbassin inde i en mørk klippehule.",
+  "src": "afsnit/03-arrakis-og-fremen-3.webp"
+ },
+ "03-arrakis-og-fremen#2": {
+  "heading": "Sandormene",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction book cover illustration in rich gouache and heavy ink lines. In the foreground, a mechanical thumper stake is driven into a sun-baked orange sand dune, its rhythmic pounding disturbing the dust in concentric rings. Mid-ground reveals a gargantuan sandworm breaking through the desert crust, its massive ringed segments textured like aged leather and stone. Small hooded Fremen figures in rugged stillsuits scale the creature's flank, using long metal hooks to pull back its giant armor scales. High contrast sunlight casts deep violet shadows across the sweeping golden dunes, while faint swirls of luminescent orange spice dust float in the hot atmosphere.",
+  "caption": "En fremen bruger kroge til at ride på en gigantisk sandorm, mens en dunker banker i sandet.",
+  "alt": "En kæmpe sandorm stiger op af sandet med en lille fremen-rytter på ryggen.",
+  "src": "afsnit/03-arrakis-og-fremen-2.webp"
+ },
+ "03-arrakis-og-fremen#1": {
+  "heading": "En planet uden vand",
+  "skip": false,
+  "motif": "A 1960s science-fiction book cover illustration in gouache and ink depicting the night sky over Arrakis. Two distinct moons hover above sharp, craggy mountain peaks of the Shield Wall. The main moon shines brightly, its cratered surface naturally forming the dark silhouette of a small desert mouse with tall ears. In the foreground, a tiny stylized desert mouse perched on a weathered rock faces the wide desert expanse below. Deep indigo, midnight blue, and stark ink shadows dominate the sky, contrasted by soft sandy gouache textures on the distant dunes under the moonlight.",
+  "caption": "Arrakis' natsky krones af to måner, hvoraf den ene bærer skyggen af den lille ørkenmus, Muad'Dib.",
+  "alt": "To måner over en mørk ørken, hvor den ene måne ligner en lille mus.",
+  "src": "afsnit/03-arrakis-og-fremen-1.webp"
  }
 }
