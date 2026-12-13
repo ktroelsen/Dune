@@ -179,9 +179,10 @@ function ChapterView({ chapter }: { chapter: Chapter }) {
   const slideshow = view === 'pictures';
   const closeFullscreen = useCallback(() => setFullscreen(false), []);
 
-  // The slideshow shows the picture of the section being read (before the first one: the hero).
+  // The slideshow shows the picture of the section being read (before the first one: the hero,
+  // or – for chapters without a hero – the first section's picture).
   const paragraph = segments[index]?.paragraph ?? 0;
-  const shownFigure = [...figures].reverse().find((f) => f.paragraph <= paragraph);
+  const shownFigure = [...figures].reverse().find((f) => f.paragraph <= paragraph) ?? (hero ? undefined : figures[0]);
   const slide = shownFigure
     ? { src: shownFigure.src, alt: shownFigure.alt, caption: shownFigure.caption }
     : hero
