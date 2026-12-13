@@ -1,0 +1,82 @@
+{
+ "01-velkommen-til-dune#4": {
+  "heading": "Sådan bruger du appen",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "01-velkommen-til-dune#3": {
+  "heading": "Hvorfor er Dune så populær?",
+  "skip": false,
+  "motif": "A sweeping gouache-and-ink painting in the style of a 1960s sci-fi book cover depicting a vast Arrakis landscape under two alien moons. In the foreground, a small, stylized figure in a flowing desert robe stands atop a jagged basalt cliff, seen from behind as they gaze over an endless sea of rolling sand dunes. A colossal cloud of shimmering orange spice dust rises in the midground, catching vibrant light. In the upper sky, retro-futuristic mechanical ornithopters fly in formation. Heavy black ink lines outline the majestic rock formations, complemented by vibrant gouache washes of amber, violet, and deep cobalt blue, evoking themes of power, ecology, and myth.",
+  "caption": "En hætteklædt skikkelse skuende ud over Arrakis' uendelige sandklitter og glødende krydderistøv.",
+  "alt": "En skikkelse på en klippe ser ud over et ørkenlandskab under to måner.",
+  "src": "afsnit/01-velkommen-til-dune-3.webp"
+ },
+ "01-velkommen-til-dune#2": {
+  "heading": "Filmene",
+  "skip": false,
+  "motif": "An epic gouache and ink painting in a 1960s science-fiction book cover style. A tiny, hooded traveler stands on a high rocky ridge, looking out over a vast, sun-scorched desert landscape under a twin-mooned sky. In the middle distance, a colossal, stylized sandworm erupts from the golden sand, releasing a plume of glowing blue spice dust into the air. Above, a pair of sleek, winged ornithopters fly in formation toward a massive, brutalist cliffside city carved directly into distant sandstone mountains. Bold ink lines and warm, painterly gouache textures create a dramatic cinematic atmosphere.",
+  "caption": "En ensom skikkelse skuer ud over et storslået ørkenlandskab med en kæmpemæssig sandorm og en fjerntliggende klippeby.",
+  "alt": "En lille hætteklædt figur kigger ud over et orange ørkenlandskab med en sandorm.",
+  "src": "afsnit/01-velkommen-til-dune-2.webp"
+ },
+ "01-velkommen-til-dune#1": {
+  "heading": "Bogen fra 1965",
+  "skip": false,
+  "motif": "A classic 1960s vintage science-fiction book cover illustration in textured gouache and dark ink lines. A small, cloaked figure stands atop a high ridge of rippling golden sand dunes under a vast, pale orange sky with two stylized moons. In the foreground, delicate, retro-futuristic mechanical devices and sparse desert grasses are embedded in the sand, holding the shifting crests in place. Distant, towering dust plumes rise from the endless desert ocean beyond, capturing the balance of desert ecology and planetary scale.",
+  "caption": "En enlig skikkelse står på en sandklit og betragter det uendelige ørkenlandskab under to måner.",
+  "alt": "En lille skikkelse ser ud over et gyldent ørkenlandskab med store sandklitter.",
+  "src": "afsnit/01-velkommen-til-dune-1.webp"
+ },
+ "02-universet#6": {
+  "heading": "Skjolde og knive",
+  "skip": false,
+  "motif": "A stylized 1960s science-fiction book cover gouache illustration depicting two masked duelists in an arched stone courtyard. One figure stands in defense, enveloped in a visible, iridescent, honeycomb-like translucent energy shield that shimmers blue. The second figure, seen from behind in dark draped attire, slowly extends a long, curved bone blade toward the defender's chest. Where the tip of the blade pierces the shimmering shield wall, the energy grid shifts to a warm orange glow, illustrating the slow-penetration effect of the Holtzman field. High-contrast ink lines define the architectural shadows, evoking classic mid-century visual futurism.",
+  "caption": "To maskerede krigere i duel, hvor en slank kniv langsomt gennemtrænger et skinnende energiskjold.",
+  "alt": "En kriger stikker en kniv igennem sin modstanders lysende energiskjold.",
+  "src": "afsnit/02-universet-6.webp"
+ },
+ "02-universet#5": {
+  "heading": "Krydderiet",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction book cover illustration in gouache and ink. In the foreground, an open metallic canister rests on a dusty ridge, spilling glowing, cinnamon-orange melange powder that swirls into the atmosphere. Beyond, a gargantuan spice harvesting machine with intricate vintage mechanical details moves across sprawling desert dunes under a dual-sun twilight. Tiny, anonymous figures clad in bulky retro-futuristic survival suits shovel orange dust into containers. The atmosphere is filled with vibrant orange particulates that contrast against a deep indigo sky, painted with rich brush textures and bold ink outlines.",
+  "caption": "Det værdifulde melange-støv samles ind af tunge maskiner på Arrakis' ørkensletter under en mørkegul sky.",
+  "alt": "Tunge maskiner opsamler orange krydderistøv på en fremmed ørkenplanet.",
+  "src": "afsnit/02-universet-5.webp"
+ },
+ "02-universet#4": {
+  "heading": "Bene Gesserit",
+  "skip": false,
+  "motif": "A moody, cavernous interior painted in gouache with deep midnight blue and heavy black ink outlines, reminiscent of a 1960s sci-fi book cover. Inside a towering basalt hall with geometric pillars, several veiled figures in long, flowing dark robes stand in silence. Seen from behind, a prominent hooded figure gazes up at a massive, glowing wall etched with intricate golden tapestry lines that branch like an ancient tree of bloodlines. Wisps of pale incense smoke drift around dark stone pedestals holding glowing glass spheres. The scene conveys mystery, hidden power, and centuries of calculated planning.",
+  "caption": "Mørke, hætteklædte skikkelser i en monumental hal foran en lysende væg med gyldne slægtslinjer.",
+  "alt": "Hætteklædte kvinder i en mørk hal foran et lysende mønster af slægtslinjer.",
+  "src": "afsnit/02-universet-4.webp"
+ },
+ "02-universet#3": {
+  "heading": "Rumfartsgildet",
+  "skip": false,
+  "motif": "A retro-futuristic 1960s science-fiction gouache painting set inside a vast Guild starship observation deck. In the center, a large translucent glass tank filled with swirling orange spice mist holds a shadowy, mutated Guild Navigator floating in suspension. Small, hooded figures in dark formal robes stand on a raised metal walkway in the lower foreground, their backs turned to the viewer as they monitor glowing analog control panels. Outside the vaulted arched window, deep space warps and folds around a massive cylindrical starship, creating shimmering concentric rings of violet and indigo light against a backdrop of distant stars.",
+  "caption": "En Gildonavigatør svæver i sit krydderikammer ombord på et af Rumfartsgildets enorme stjerneskibe.",
+  "alt": "En navigatør i et mistfyldt kammer ombord på et stjerneskib.",
+  "src": "afsnit/02-universet-3.webp"
+ },
+ "02-universet#2": {
+  "heading": "Kejseren og de store huse",
+  "skip": false,
+  "motif": "An expansive imperial audience hall on the planet Kaitain designed in a dramatic 1960s retro-futuristic style. High arched reticulated windows let in streaming golden sunlight that reflects off a polished obsidian floor. Tall, sweeping banners in deep crimson, ocean blue, and dark brass hang from towering marble pillars, symbolizing the rival Great Houses and the Imperial court. In the middle distance, small, stylized figures of ambassadors clad in rich hooded cloaks stand before a line of towering, heavily armored guards in angular white suits. Deep in the background, a high geometric throne sits on a stepped pedestal under a suspended metallic canopy, evoking absolute cosmic power and feudal tension.",
+  "caption": "En kejserlig tronsal på planeten Kaitain, hvor de store adelsfamilier og kejserens gardister samles.",
+  "alt": "Storslået futuristisk tronsal med marmorsøjler, bannere og små hætteklædte skikkelser.",
+  "src": "afsnit/02-universet-2.webp"
+ },
+ "02-universet#1": {
+  "heading": "Ingen tænkende maskiner",
+  "skip": false,
+  "motif": "In a high-ceilinged, angular stone study illuminated by geometric sunbeams, a stylized mentat clad in heavy robes is seen from behind, seated at an oversized dark wood desk. The desk is covered in hand-drawn star charts, layered parchment scrolls, and delicate glass carafes filled with glowing ruby-red sapho fluid. In a shadowed corner, rusty, broken mechanical gears of ancient prohibited automata lie buried in dust. The palette uses deep cobalt blues, warm amber, and vivid crimson accents in a textured 1960s sci-fi book cover style, emphasizing human intellect over forbidden technology.",
+  "caption": "En mentat studerer stjernekort og skriftruller ved et skrivebord med safosaft, mens ødelagte tandhjul ligger i skyggen.",
+  "alt": "En kådeklædt mentat sidder ved et skrivebord med røde glasflasker og stjernekort.",
+  "src": "afsnit/02-universet-1.webp"
+ }
+}

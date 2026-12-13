@@ -17,11 +17,26 @@
     "10-part-three",
     "11-klar-til-biografen"
   ],
-  "years": { "before": "BG", "after": "AG", "today": false },
+  "years": {
+    "before": "BG",
+    "after": "AG",
+    "today": false
+  },
   "guide": {
     "intro": "Tag et billede af en plakat, en bogforside, en figur eller en tekst om Dune, så fortæller guiden, hvad det er, og hvor du kan læse mere.",
     "placeholder": "Fx: Hvem er det på plakaten?"
   },
-  "podcasts": [],
+  "podcasts": [
+    {
+      "id": "intro",
+      "title": "Dune på et kvarter",
+      "src": "podcasts/intro.mp3",
+      "description": "Lise og Jonas genopfrisker universet, Part One og Part Two – og hvad man skal huske før Part Three. Ingen spoilers. Lavet med AI (Gemini) ud fra appens kapitler.",
+      "chapters": [
+        "01-velkommen-til-dune",
+        "11-klar-til-biografen"
+      ]
+    }
+  ],
   "extras": []
 }

@@ -20,7 +20,7 @@ Mål: en app, vi kan bruge til at genopfriske Dune Part One og Part Two, før vi
 
 ## Muligt næste
 
-1. Afsnitsbilleder (Gemini, egen stil – fx ørkenradering i sand, rust og blåt; ingen skuespillere). Overslag før kørsel: ca. 1 kr. pr. billede med Pro Image, ca. 30–40 billeder.
-2. Podcast »Dune på et kvarter« (`tools/podcast/`), ca. 2–5 kr.
+1. ✅ Afsnitsbilleder (Gemini, gouache/tusch som et sci-fi-bogomslag fra 1960'erne; ingen skuespillere), december 2026.
+2. ✅ Podcast »Dune på et kvarter« (`tools/podcast/`, 15 min.), december 2026.
 3. »Prøv selv«: fx en quiz om, hvilket hus du hører til.
 4. Kapitel om Part Three efter premieren (med spoiler-advarsel).
