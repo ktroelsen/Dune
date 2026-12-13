@@ -198,5 +198,53 @@
   "caption": "En kejserlig udsending ankommer til Caladans kystslot for at overdrage ordren om Arrakis.",
   "alt": "Et guldfarvet rumskib landet på en våd stenterrasse ved et mørkt hav.",
   "src": "afsnit/05-part-one-ankomsten-1.webp"
+ },
+ "06-part-one-forraederiet#6": {
+  "heading": "Mødet med fremenerne",
+  "skip": false,
+  "motif": "A shadowy, cavernous rock basin under a violet night sky illuminated by two pale moons. In the center, two small, anonymous figures clad in bulky grey stillsuits face each other in a ritual duel, white crysknives glinting in the moonlight. Surrounding them in a tight circle are numerous cloaked Fremen figures seen from behind and in deep profile, their faces hidden beneath dark hoods where only faint indigo-blue eyes glow. Fine trails of orange spice dust float in the still desert air around the rocks. Thick black ink line-work frames the towering canyon walls, evoking a dramatic mid-century science-fiction paperback atmosphere.",
+  "caption": "Paul i sin første duel på liv og død mod fremen-krigeren Jamis i kløftens skygger.",
+  "alt": "Silhuetter af to krigere i en knivduel omringet af hætteklædte fremenere i natten.",
+  "src": "afsnit/06-part-one-forraederiet-6.webp"
+ },
+ "06-part-one-forraederiet#5": {
+  "heading": "Syner i teltet",
+  "skip": false,
+  "motif": "Inside a translucent conical survival tent pitched among dark jagged desert rocks under a deep night sky, two hooded figures sit in silhouette. Golden-orange spice dust glimmers and swirls softly within the tent's glowing interior, illuminating their shadowed forms. Floating spectral visions drift through the dark canvas walls: phantom banners of deep green and black waving against a star-filled cosmos, accompanied by ghostly marching legions with raised spears. Bold gouache brushstrokes in navy, ochre, and deep olive green, combined with heavy 1960s science-fiction book cover ink hatching, capture the tense atmosphere of destiny, anger, and foresighted revelation.",
+  "caption": "I et lille ørkentelt ser Paul synet af en fremtidig hellig krig under Atreides' grønne og sorte faner.",
+  "alt": "Et lystelt i natten med glødende krydderistøv og synet af grønne og sorte faner.",
+  "src": "afsnit/06-part-one-forraederiet-5.webp"
+ },
+ "06-part-one-forraederiet#4": {
+  "heading": "Duncan og Kynes",
+  "skip": false,
+  "motif": "A 1960s sci-fi gouache-and-ink painting depicting a dramatic desert scene at twilight. In the immediate foreground, seen from behind, a small stylized figure in a beige desert robe kneels in the golden sand, placing a metallic rhythmic thumper into the ground. In the background, an enormous, stylized sandworm violently breaches the sandy ridge, its round tooth-lined maw emerging into a swirling cloud of orange-cinnamon spice dust. Farther away, tiny geometric figures clad in dark grey armor stumble backwards in panic. The sky above is deep twilight indigo with two pale moons, painted with expressive ink linework and textured gouache washes.",
+  "caption": "En hætteklædt skikkelse slår en dunker i sandet, mens en kæmpe sandorm bryder frem i skumringen.",
+  "alt": "En kæmpe sandorm stiger op af sandet foran en lille hætteklædt figur i skumringen.",
+  "src": "afsnit/06-part-one-forraederiet-4.webp"
+ },
+ "06-part-one-forraederiet#3": {
+  "heading": "Ud i ørkenen",
+  "skip": false,
+  "motif": "A dim, subterranean research chamber carved from rough desert rock, lit by softly glowing amber lanterns and retro-futuristic brass moisture condensers. In the foreground, stylized hooded figures in shadowy Fremen robes watch from the side. In the center, a slender, young figure seen from behind fastens the intricate tubing and buckles of an organic, dark grey stillsuit with natural expertise. Swirls of spice dust drift through atmospheric light beams from high vents. The 1960s pulp sci-fi aesthetic features heavy ink linework, saturated ochre and deep indigo tones, and painterly gouache textures detailing the survival gear and rugged stone walls.",
+  "caption": "Paul tilpasser sin stilldragt perfekt i Liet Kynes' skjulte forskningsstation i ørkenen.",
+  "alt": "En slank figur i en mørk stilldragt i en underjordisk forskningsstation af sten.",
+  "src": "afsnit/06-part-one-forraederiet-3.webp"
+ },
+ "06-part-one-forraederiet#2": {
+  "heading": "Angrebet",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction book cover night scene depicting the assault on the Arrakeen citadel. Massive, monolithic dark dropships descend from an indigo sky filled with fiery orange explosions and green energy beams. Below, the massive, brutalist stone ramparts of the desert palace are enveloped in rising smoke and flickering light. In the lower foreground, small, anonymous stylized figures in silhouette run along the high walls amidst beams of light. The composition emphasizes towering scale, geometric architecture, and retro-futuristic violence without gore, painted in rich gouache textures and sharp ink outlines.",
+  "caption": "Harkonnen-skibe angriber Arrakeens massive stenfæstning om natten i et hav af ild og røg.",
+  "alt": "Monolitiske rumskibe angriber en belyst ørkenfæstning om natten.",
+  "src": "afsnit/06-part-one-forraederiet-2.webp"
+ },
+ "06-part-one-forraederiet#1": {
+  "heading": "Dr. Yueh",
+  "skip": false,
+  "motif": "Inside the cavernous, brutalist stone interior of the Arrakeen palace at night, a stark desk sits in dramatic shadow beneath a single glowing yellow orb. Resting on the cold stone surface is an open survival pack alongside a tiny silver poison tooth, rendered in rich gouache textures and sharp ink linework. Through a towering geometric archway in the background, dark retro-futuristic warships with glowing orange thrusters descend through the night sky toward the distant city. The atmosphere is quiet and tragic, using mid-century sci-fi aesthetics with bold blocky shadows, muted ochre walls, and stark deep-blue darkness.",
+  "caption": "Et overlevelsessæt og den falske gifttand ligger klar i paladset, mens fjendtlige skibe ankommer i natten.",
+  "alt": "Et overlevelsessæt og en gifttand på et bord i et palads med rumskibe udenfor.",
+  "src": "afsnit/06-part-one-forraederiet-1.webp"
  }
 }
