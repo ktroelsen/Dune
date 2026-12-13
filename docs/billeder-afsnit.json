@@ -390,5 +390,53 @@
   "caption": "En enlig Fremen-skikkelse vender ryggen til en knælende skare under Arrakis' dobbelte måner.",
   "alt": "En hætteklædt skikkelse går væk fra en stor knælende menneskemængde i ørkenen.",
   "src": "afsnit/09-bog-og-film-1.webp"
+ },
+ "10-part-three#6": {
+  "heading": "Det skal du huske",
+  "skip": false,
+  "motif": "A 1960s science-fiction book cover gouache-and-ink illustration depicting the fracture of Bene Gesserit control. In a dark, brutalist stone hall, small hooded Sisterhood figures in heavy black robes stand around a glowing glass basin filled with iridescent orange spice dust. Above them, a massive wall fresco shows a stylized, blank-faced silhouette stepping out of an intricate spiderweb of golden threads. Orange-cinnamon spice mist drifts through the cool blue shadows of the hall, catching dramatic highlights. Through a towering arched window, the distant burning sands of Arrakis gleam under twin moons, emphasizing the vast reach of the uncontrolled Kwisatz Haderach.",
+  "caption": "Bene Gesserits skæbnesvangre tab af kontrol over Kwisatz Haderach og den dyrebare krydderi-magt.",
+  "alt": "Hætteklædte skikkelser i en mørk stensal omkring en lysende skål med orange krydderi.",
+  "src": "afsnit/10-part-three-6.webp"
+ },
+ "10-part-three#5": {
+  "heading": "Premieren",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "10-part-three#4": {
+  "heading": "Nye ord",
+  "skip": false,
+  "motif": "A mysterious laboratory of the Bene Tleilax rendered in rich 1960s sci-fi gouache and ink. Cylindrical glass tanks filled with translucent amber liquid glow softly in a cavernous, darkened chamber. Inside the tanks, vague, motionless human silhouettes float in suspended animation. On a high metal catwalk in the foreground, small hooded figures wearing dark, voluminous robes observe the glowing vats from behind. Complex glass conduits and brass-fitted valves wind through the shadowy room, emphasizing retro-futuristic biotechnology. The atmosphere is quiet, secret, and unsettling, evoking the uncanny lore of genetic manipulation, gholas, and shape-shifting Face Dancers.",
+  "caption": "Et hemmeligt laboratorium hos Bene Tleilax, hvor kropstanke og genetiske skabelser udvikles i mørket.",
+  "alt": "Mørkt laboratorium med lysende glassylindere, der indeholder menneskelige skikkelser.",
+  "src": "afsnit/10-part-three-4.webp"
+ },
+ "10-part-three#3": {
+  "heading": "Rollelisten",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "10-part-three#2": {
+  "heading": "Mange år senere",
+  "skip": false,
+  "motif": "In a cavernous, brutalist palace chamber with towering stone pillars and cold geometric shadows, a secret circle of hooded conspirators stands around a glowing blue-and-orange holomap of the cosmos. The figures wear long, stylized cloaks of dark green, black, and deep indigo, their faces obscured beneath deep hoods. Above them on an elevated stone balcony, a lonely small figure wrapped in a dark regal cloak with a long trailing mantle looks down from behind into the misty depths of the hall. Deep indigo and rust-orange gouache tones dominate, with heavy black ink crosshatching creating a mysterious 1960s sci-fi aesthetic filled with high contrast and looming architecture.",
+  "caption": "En skummelt belyst sal, hvor tilslørede skikkelser samles i skyggerne under kejserens fjerne blik.",
+  "alt": "Hætteklædte skikkelser samlet omkring et glødende kort i en mørk stensal.",
+  "src": "afsnit/10-part-three-2.webp"
+ },
+ "10-part-three#1": {
+  "heading": "Bogen bag filmen",
+  "skip": false,
+  "motif": "A 1960s sci-fi book cover style gouache-and-ink painting depicting a cavernous imperial throne room carved from dark, angular stone. A massive, stylized golden throne sits empty at the top of a towering flight of polished steps. At the base of the stairs, a tiny hooded figure in dark robes stands alone, casting a long, black shadow across the grand tiled floor. Sunlight streams through tall, narrow window slits, illuminating floating orange spice dust in the air. Rich emerald green shadows and deep violet tones contrast with ink linework, capturing a heavy mood of power, isolation, and political intrigue.",
+  "caption": "En ensom skikkelse i mørke kapper står foran en enorm, tom guldtrone i en mørk stensal.",
+  "alt": "En lille tildækket skikkelse kaster en lang skygge i en gigantisk tronsal.",
+  "src": "afsnit/10-part-three-1.webp"
  }
 }
