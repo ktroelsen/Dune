@@ -158,5 +158,45 @@
   "caption": "Hus Atreides samlet omkring et lysende kortbord i et storslået stenkammer før afrejsen.",
   "alt": "Et storslået stenkammer med atreidesbannere og små figurer omkring et lysende hologrambord.",
   "src": "afsnit/04-personerne-1.webp"
+ },
+ "05-part-one-ankomsten#5": {
+  "heading": "Fælden lukker sig",
+  "skip": false,
+  "motif": "A shadow-drenched interior of a massive, industrial chamber on Giedi Prime. In the center, a heavy metallic map table projects a flickering orange light over dark architectural blueprints. Surrounding the table from behind and in heavy silhouette are three imposing Harkonnen officers in bulky black robes, alongside two taller, rigid Sardaukar commanders draped in ash-grey combat gear. Bold black ink shadows cut across rich gouache washes of deep plum, rust, and sickly olive green, capturing a cold, conspiratorial atmosphere of impending betrayal without revealing any face details.",
+  "caption": "Harkonnen-officerer og sardaukar-kommandører samles i dæmpet belysning omkring et lysende kort over Arrakis.",
+  "alt": "Mørke silhuetter af officersskikkelser omkring et orange lysende kortbord i et dunkelt rum.",
+  "src": "afsnit/05-part-one-ankomsten-5.webp"
+ },
+ "05-part-one-ankomsten#4": {
+  "heading": "Krydderihøsteren",
+  "skip": false,
+  "motif": "A massive, yellow-and-rust mechanical spice harvester is partially swallowed by a giant sand-burrowing worm emerging from towering orange sand dunes. The sandworm's ringed, cavernous mouth erupts from the sand beneath a cloud of glowing orange spice dust. In the turquoise sky above, two retro-futuristic ornithopters with delicate dragonfly wings hover near the collapsing machine. In the foreground, tiny stylized figures wearing hooded beige stillsuits hurry aboard an ornithopter's lowered ramp, escaping the vortex of sand. The composition uses dramatic gouache textures and deep ink outlines in a classic 1960s science-fiction book illustration style.",
+  "caption": "En enorm sandorm sluger krydderihøsteren, mens ornitoptere redder arbejderne ud af den orange støvsky.",
+  "alt": "En enorm sandorm sluger en maskine i det orange ørkensand.",
+  "src": "afsnit/05-part-one-ankomsten-4.webp"
+ },
+ "05-part-one-ankomsten#3": {
+  "heading": "Ankomsten",
+  "skip": false,
+  "motif": "A dramatic 1960s science-fiction interior painted in rich gouache and ink. Inside a vast, cavernous stone council chamber in Arrakeen, harsh desert sunlight pours through high, narrow slit windows, casting long geometric shadows. In the center, a group of tall, stylized figures clad in formal dark cloaks gather around a massive polished black stone table. Standing opposite them, a solitary figure in a dusty, hooded desert stillsuit leans over the table. A tiny glistening droplet resting on the dark surface becomes the focal point under a beam of amber light. The mood is tense and ceremonial, rendered with bold mid-century brushstrokes and textured ink lines.",
+  "caption": "Fremen-lederen Stilgar tilbyder hertugens råd sin mest dyrebare gave: vand spyttet på det massive stenbord.",
+  "alt": "Hætteklædt mand står ved et stort stenbord i en solbelyst stensal.",
+  "src": "afsnit/05-part-one-ankomsten-3.webp"
+ },
+ "05-part-one-ankomsten#2": {
+  "heading": "Gom jabbar",
+  "skip": false,
+  "motif": "An atmospheric interior scene rendered in rich 1960s sci-fi book cover gouache and ink. In a stone-walled chamber with tall, narrow windows, a small young figure sits with his back partially turned, his hand inserted into a matte-black metallic cube resting on a carved pedestal. Looming over him is an imposing figure clad in voluminous, shadowy black robes and a thick face-concealing veil. The tall figure holds a delicate, needle-sharp golden pin close to the youth's neck. A faint, fiery orange glow bleeds from the slit of the black box, casting dramatic long shadows across the cold floor tiles.",
+  "caption": "Paul anbringer sin hånd i den sorte boks under den tilslørede Pastor Moders overvågning.",
+  "alt": "En dreng har hånden i en sort boks, mens en tilsløret skikkelse holder en nål.",
+  "src": "afsnit/05-part-one-ankomsten-2.webp"
+ },
+ "05-part-one-ankomsten#1": {
+  "heading": "Kejserens ordre",
+  "skip": false,
+  "motif": "A high-angle view of a grand stone landing terrace on Caladan, carved into coastal cliffs above a churning emerald ocean under a brooding, stormy sky. A massive, gleaming gold and obsidian imperial shuttle with sharp geometric fins rests on the wet flagstones. A formal procession of tiny, stylized figures in elongated indigo and bronze robes walks along a carpet towards a tall archway of the fortress. Deep gouache brushstrokes capture the sea mist, while crisp ink linework highlights the retro-futuristic architectural angles and banners, evoking a 1960s science-fiction book cover.",
+  "caption": "En kejserlig udsending ankommer til Caladans kystslot for at overdrage ordren om Arrakis.",
+  "alt": "Et guldfarvet rumskib landet på en våd stenterrasse ved et mørkt hav.",
+  "src": "afsnit/05-part-one-ankomsten-1.webp"
  }
 }
