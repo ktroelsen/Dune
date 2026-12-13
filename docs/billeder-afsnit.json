@@ -118,5 +118,45 @@
   "caption": "Arrakis' natsky krones af to måner, hvoraf den ene bærer skyggen af den lille ørkenmus, Muad'Dib.",
   "alt": "To måner over en mørk ørken, hvor den ene måne ligner en lille mus.",
   "src": "afsnit/03-arrakis-og-fremen-1.webp"
+ },
+ "04-personerne#5": {
+  "heading": "Alia",
+  "skip": false,
+  "motif": "A mystical gouache-and-ink illustration depicting a vast, shadowed sietch sanctuary interior carved from dark reddish stone. A hooded female figure in deep blue, flowing robes stands with her back to the viewer, one hand resting on her abdomen. Before her, swirling clouds of glowing, rust-orange spice dust form a translucent, stylized vision of a slender adult figure suspended in a beam of surreal starlight filtering through a high cavern vent. Deep indigo shadows contrast with vibrant cinnamon-orange mist and soft luminescent blue accents, creating an eerie, prescient atmosphere evocative of a 1960s sci-fi paperback cover.",
+  "caption": "En hætteklædt kvinde i en grottesal, hvor orange krydderistøv danner et sløret syn af en fremtidig skikkelse.",
+  "alt": "En hætteklædt kvinde i en mørk hule overfor et lysende orange syn.",
+  "src": "afsnit/04-personerne-5.webp"
+ },
+ "04-personerne#4": {
+  "heading": "Fremenerne",
+  "skip": false,
+  "motif": "Deep inside a vast subterranean Fremen sietch carved out of dark basalt rock, cavernous arches cast heavy ink shadows over a gathered council. Stylized, cloaked figures clad in dark grey stillsuits and flowing robes stand near glowing turquoise water catchers. Swirls of burnt-orange spice dust hang in the cool cavern air, caught in thin beams of natural sunlight filtering down through high roof vents. A few figures turned slightly toward the viewer reveal faint, luminous blue-in-blue eyes beneath deep fabric hoods. The atmosphere is quiet, secret, and sacred, rich with retro 1960s sci-fi gouache textures, deep indigo shadows, ochre highlights, and bold ink linework.",
+  "caption": "Fremenerne samlet i mørket i en underjordisk sietch på Arrakis.",
+  "alt": "En underjordisk klippehule med hætteklædte fremener i dragter og lysende blå øjne.",
+  "src": "afsnit/04-personerne-4.webp"
+ },
+ "04-personerne#3": {
+  "heading": "Kejseren og hoffet",
+  "skip": false,
+  "motif": "A grand 1960s retro-futuristic imperial hall with soaring brutalist stone pillars and vast geometry. Deep in the background, a gilded throne sits elevated on a steep flight of marble stairs, bathed in a beam of harsh golden light. In the foreground, small stylized figures in dark veiled gowns and elaborate tall headpieces stand whispering together in deep shadow, while distant court guards in heavy ceremonial armor stand rigid along the monumental walls. Floating brass glow-globes cast soft pools of light across polished dark floors. Gouache and ink painting with dramatic chiaroscuro, rich gold, deep violet, and obsidian black tones.",
+  "caption": "Kejserens hof med skikkelser i tunge gevandter under det storslåede kejserlige palads' knejsende søjler.",
+  "alt": "En storslået tronsal med små tilslørede skikkelser og et gyldent sæde i baggrunden.",
+  "src": "afsnit/04-personerne-3.webp"
+ },
+ "04-personerne#2": {
+  "heading": "Hus Harkonnen",
+  "skip": false,
+  "motif": "A vast, cavernous hall on the industrial homeworld of Giedi Prime, rendered in high-contrast 1960s science-fiction book cover style using gouache and dark ink. Monolithic obsidian pillars with harsh geometric angles rise into dense shadows. High above a mirror-like black floor, a massive rounded silhouette of a floating figure hovers menacingly between faint globes of light. Below, tiny stylized guards in heavy angular armor stand at attention in rigid rows. The palette relies on stark monochrome whites, heavy ink blacks, and muted sickly green highlights, conveying cold tyrannical power.",
+  "caption": "Den svævende baron overskuer sine tropper i en monumental hall på den industrielle planet Giedi Prime.",
+  "alt": "En enorm svævende silhuet over små opstillede vagter i en mørk, stram tronsal.",
+  "src": "afsnit/04-personerne-2.webp"
+ },
+ "04-personerne#1": {
+  "heading": "Hus Atreides",
+  "skip": false,
+  "motif": "A dramatic high-angle view inside a cavernous stone council chamber of House Atreides. Heavy banners bearing a stylized red hawk emblem hang against cool teal walls. In the center of the room, several small, stylized figures in noble dark green uniforms stand around a glowing holographic table displaying a projection of the desert planet Arrakis. Deep gouache brushstrokes and sharp ink contour lines create a moody 1960s sci-fi aesthetic, with dramatic contrast between the shadowy, monolithic architecture and the warm orange-gold light reflecting off the central map projection.",
+  "caption": "Hus Atreides samlet omkring et lysende kortbord i et storslået stenkammer før afrejsen.",
+  "alt": "Et storslået stenkammer med atreidesbannere og små figurer omkring et lysende hologrambord.",
+  "src": "afsnit/04-personerne-1.webp"
  }
 }
