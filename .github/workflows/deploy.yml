@@ -86,7 +86,7 @@ jobs:
           WEBDEPLOY_URL: ${{ secrets.SIMPLY_WEBDEPLOY_URL }}
           WEBDEPLOY_SITE: ${{ secrets.SIMPLY_WEBDEPLOY_SITE }}
           WEBDEPLOY_USERNAME: ${{ secrets.SIMPLY_WEBDEPLOY_USERNAME }}
-          WEBDEPLOY_PASSWORD: ${{ secrets.SIMPLY_WEBDEPLOY_PASSEORD }}
+          WEBDEPLOY_PASSWORD: ${{ secrets.SIMPLY_WEBDEPLOY_PASSWORD }}
         run: |
           # Guard: sync deletes everything on the target site that is not in this build. This
           # repo may only ever land on its own site (a wrong _SITE once wiped another app).
