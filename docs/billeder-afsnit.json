@@ -18,7 +18,7 @@
  "01-velkommen-til-dune#2": {
   "heading": "Filmene",
   "skip": false,
-  "motif": "An epic gouache and ink painting in a 1960s science-fiction book cover style. A tiny, hooded traveler stands on a high rocky ridge, looking out over a vast, sun-scorched desert landscape under a twin-mooned sky. In the middle distance, a colossal, stylized sandworm erupts from the golden sand, releasing a plume of glowing blue spice dust into the air. Above, a pair of sleek, winged ornithopters fly in formation toward a massive, brutalist cliffside city carved directly into distant sandstone mountains. Bold ink lines and warm, painterly gouache textures create a dramatic cinematic atmosphere.",
+  "motif": "An epic gouache and ink painting in a 1960s science-fiction book cover style. A tiny, hooded traveler stands on a high rocky ridge, looking out over a vast, sun-scorched desert landscape under a twin-mooned sky. In the middle distance, a colossal, stylized sandworm erupts from the golden sand, releasing a plume of glowing blue spice dust into the air. Above, a pair of sleek, winged ornithopters fly in formation toward a massive, brutalist cliffside city carved directly into distant sandstone mountains. Bold ink lines and warm, painterly gouache textures create a dramatic cinematic atmosphere. Correction: the spice plume is orange-cinnamon, not blue.",
   "caption": "En ensom skikkelse skuer ud over et storslået ørkenlandskab med en kæmpemæssig sandorm og en fjerntliggende klippeby.",
   "alt": "En lille hætteklædt figur kigger ud over et orange ørkenlandskab med en sandorm.",
   "src": "afsnit/01-velkommen-til-dune-2.webp"
@@ -66,7 +66,7 @@
  "02-universet#2": {
   "heading": "Kejseren og de store huse",
   "skip": false,
-  "motif": "An expansive imperial audience hall on the planet Kaitain designed in a dramatic 1960s retro-futuristic style. High arched reticulated windows let in streaming golden sunlight that reflects off a polished obsidian floor. Tall, sweeping banners in deep crimson, ocean blue, and dark brass hang from towering marble pillars, symbolizing the rival Great Houses and the Imperial court. In the middle distance, small, stylized figures of ambassadors clad in rich hooded cloaks stand before a line of towering, heavily armored guards in angular white suits. Deep in the background, a high geometric throne sits on a stepped pedestal under a suspended metallic canopy, evoking absolute cosmic power and feudal tension.",
+  "motif": "An expansive imperial audience hall on the planet Kaitain designed in a dramatic 1960s retro-futuristic style. High arched reticulated windows let in streaming golden sunlight that reflects off a polished obsidian floor. Tall, sweeping banners in deep crimson, ocean blue, and dark brass hang from towering marble pillars, symbolizing the rival Great Houses and the Imperial court. In the middle distance, small, stylized figures of ambassadors clad in rich hooded cloaks stand before a line of towering, heavily armored guards in angular white suits. Deep in the background, a high geometric throne sits on a stepped pedestal under a suspended metallic canopy, evoking absolute cosmic power and feudal tension. Correction: the imperial guards wear dark grey-and-ochre armour with tall helmets and long capes – no white armour, nothing resembling Star Wars troopers.",
   "caption": "En kejserlig tronsal på planeten Kaitain, hvor de store adelsfamilier og kejserens gardister samles.",
   "alt": "Storslået futuristisk tronsal med marmorsøjler, bannere og små hætteklædte skikkelser.",
   "src": "afsnit/02-universet-2.webp"
@@ -114,7 +114,7 @@
  "03-arrakis-og-fremen#1": {
   "heading": "En planet uden vand",
   "skip": false,
-  "motif": "A 1960s science-fiction book cover illustration in gouache and ink depicting the night sky over Arrakis. Two distinct moons hover above sharp, craggy mountain peaks of the Shield Wall. The main moon shines brightly, its cratered surface naturally forming the dark silhouette of a small desert mouse with tall ears. In the foreground, a tiny stylized desert mouse perched on a weathered rock faces the wide desert expanse below. Deep indigo, midnight blue, and stark ink shadows dominate the sky, contrasted by soft sandy gouache textures on the distant dunes under the moonlight.",
+  "motif": "A 1960s science-fiction book cover illustration in gouache and ink depicting the night sky over Arrakis. Two distinct moons hover above sharp, craggy mountain peaks of the Shield Wall. The main moon shines brightly, its cratered surface naturally forming the dark silhouette of a small desert mouse with tall ears. In the foreground, a tiny stylized desert mouse perched on a weathered rock faces the wide desert expanse below. Deep indigo, midnight blue, and stark ink shadows dominate the sky, contrasted by soft sandy gouache textures on the distant dunes under the moonlight. Correction: the shadow on the second moon is clearly a small desert jumping mouse (kangaroo-mouse with long tail and big ears), not a rabbit.",
   "caption": "Arrakis' natsky krones af to måner, hvoraf den ene bærer skyggen af den lille ørkenmus, Muad'Dib.",
   "alt": "To måner over en mørk ørken, hvor den ene måne ligner en lille mus.",
   "src": "afsnit/03-arrakis-og-fremen-1.webp"
@@ -438,5 +438,37 @@
   "caption": "En ensom skikkelse i mørke kapper står foran en enorm, tom guldtrone i en mørk stensal.",
   "alt": "En lille tildækket skikkelse kaster en lang skygge i en gigantisk tronsal.",
   "src": "afsnit/10-part-three-1.webp"
+ },
+ "11-klar-til-biografen#4": {
+  "heading": "Efter filmen",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "11-klar-til-biografen#3": {
+  "heading": "Gode råd til biografturen",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "11-klar-til-biografen#2": {
+  "heading": "De vigtigste spørgsmål",
+  "skip": true,
+  "motif": "",
+  "caption": "",
+  "alt": "",
+  "src": null
+ },
+ "11-klar-til-biografen#1": {
+  "heading": "Hele historien på fem minutter",
+  "skip": false,
+  "motif": "A dramatic gouache-and-ink composition in 1960s sci-fi book cover style depicting the epic climax on Arrakis. A broken, jagged rock wall reveals a swirling spice storm, through which immense, armored sandworms burst from the desert floor. Above the orange-hued dust clouds, sleek dragonfly-like ornithopters dart beneath towering, needle-shaped starships lifting off toward space. In the dark foreground shadow, a tight group of anonymous Fremen warriors in draped grey stillsuits and dark hoods stand with their backs turned, gazing up at the grand exodus. The palette features deep indigo night, vibrant cinnamon orange dust, and faded ochre textures with bold ink outlines.",
+  "caption": "Fremen-krigere ser de store rumskibe stige mod rummet over Arrakis' støvfyldte ørkenlandskab.",
+  "alt": "Sci-fi maleri i 1960'er-stil af rumskibe og sandorme i et orange ørkenlandskab.",
+  "src": "afsnit/11-klar-til-biografen-1.webp"
  }
 }

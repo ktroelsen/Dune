@@ -23,6 +23,8 @@ Om få dage sidder du i biografen. Her er det hele kogt ned, så du har det fris
 
 ## Hele historien på fem minutter
 
+![Sci-fi maleri i 1960'er-stil af rumskibe og sandorme i et orange ørkenlandskab.](afsnit/11-klar-til-biografen-1.webp "Fremen-krigere ser de store rumskibe stige mod rummet over Arrakis' støvfyldte ørkenlandskab.")
+
 I år 10191 sender kejser Shaddam IV hus Atreides til ørkenplaneten Arrakis, det eneste sted i universet, hvor krydderiet findes. Det er en fælde. Med kejserens hjælp angriber hus Harkonnen, og forræderen dr. Yueh slår skjoldene fra. Hertug Leto dør, Duncan Idaho ofrer sig, og Paul og hans mor Jessica flygter ud i ørkenen.
 
 Fremenerne, ørkenens folk, tager dem til sig, efter at Paul har vundet en duel mod Jamis. Fremenerne har en profeti om en frelser udefra, og den passer på Paul – fordi Bene Gesserit plantede den for længe siden. Jessica drikker Livets Vand og bliver Pastor Moder, og hun spreder profetien. Paul bliver kriger, får navnene Usul og Muad'Dib, rider på en sandorm og forelsker sig i Chani, som tvivler på profetien.
