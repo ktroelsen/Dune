@@ -342,5 +342,53 @@
   "caption": "Sietch Tabr ødelægges af Harkonnernes luftangreb, mens overlevende fremener flygter mod syd over sandet.",
   "alt": "En bombeangrebet klippehule i ørkenen med flygtende, hætteklædte silhuetter i forgrunden.",
   "src": "afsnit/08-part-two-den-hellige-krig-1.webp"
+ },
+ "09-bog-og-film#6": {
+  "heading": "Slutningen",
+  "skip": false,
+  "motif": "A 1960s science-fiction gouache-and-ink illustration depicting a dramatic parting of paths in Arrakis. Inside a cavernous, brutalist palace hall of golden stone, two stylized silhouette figures in elaborate imperial regalia stand together in deep shadow near an ornate metal throne. Framing the scene is a massive, towering arched gateway opening out onto the blazing orange desert outside. In the far distance beyond the arch, a single small, hooded figure wearing a dusty stillsuit walks away alone into the vast, wind-swept sand dunes. Swirling spice dust glints in the harsh double sunlight, casting long, stark shadows across the sand and stone floor.",
+  "caption": "En enkelt skikkelse vandrer alene ud i ørkenen, mens kejserpaladsets skygger kastes over sandet.",
+  "alt": "En hætteklædt skikkelse går alene ud i ørkenen væk fra et monumentalt palads.",
+  "src": "afsnit/09-bog-og-film-6.webp"
+ },
+ "09-bog-og-film#5": {
+  "heading": "Feyd-Rautha og Irulan",
+  "skip": false,
+  "motif": "A split 1960s sci-fi gouache composition contrasting royal intellect and brutal combat. On the right, inside an opulent imperial vault, a small hooded female figure in flowing golden robes stands before a massive open journal, taking notes near tall brass columns and intricate stargazing spheres. On the left, a stark, starkly monochromatic amphitheater carved into black volcanic rock looms under a pale monochrome sun. In the dusty arena floor far below, tiny stylized gladiatorial figures stand face-to-face with drawn blades. Heavy ink cross-hatching and textured gouache washes highlight the dual themes of written historical record and violent martial spectacle.",
+  "caption": "Prinsesse Irulans kronik og en fjern gladiatorarena i et kontrastfyldt 60'er sci-fi motiv.",
+  "alt": "En hætteklædt figur ved et stort manuskript overfor en sort-hvid arena.",
+  "src": "afsnit/09-bog-og-film-5.webp"
+ },
+ "09-bog-og-film#4": {
+  "heading": "Personer, der er ændret eller væk",
+  "skip": false,
+  "motif": "A grand retro-futuristic imperial hall with towering geometric arches and long indigo shadows stretching across a polished stone floor. In the foreground, a low marble table holds an open leather-bound folio with blank parchment pages and a small brass hourglass spilling glowing orange spice dust. In the background, two small, stylized figures stand in shadow: a hooded Bene Gesserit lady in flowing dark robes and a Mentat advisor in a high-collared tunic standing near a brass computing console with glowing dials. The atmosphere is tense and mysterious, rendered in rich gouache textures of ochre, teal, and glowing orange.",
+  "caption": "Figurer i skyggerne af et storslået palads på Arrakis, hvor skæbner og fortællinger ændres.",
+  "alt": "En storslået paladshal i skygger med små silhuetter af rådgivere og en Bene Gesserit.",
+  "src": "afsnit/09-bog-og-film-4.webp"
+ },
+ "09-bog-og-film#3": {
+  "heading": "Baronens død",
+  "skip": false,
+  "motif": "In a grand, shadowy throne room of Arrakeen palace, brutalist obsidian architecture looms overhead under harsh, angular light. A massive, floating silhouette of the Baron in heavy suspended robes hovers near a fallen heraldic banner. Below, two small, stylized figures approach the shadowy form from behind: a tiny, shrouded child holding a gleaming slender needle, and a taller hooded figure in a dark Fremen stillsuit with a drawn blade. Glowing orange spice dust floats through shafts of green-tinted light, creating an atmospheric, tense mood reminiscent of a classic 1960s pulp science-fiction cover with rich ink lines and textured gouache washes.",
+  "caption": "Baron Harkonnens skæbne i tronsalen, hvor både den lille Alia og Paul står over for ham.",
+  "alt": "En svævende skyggeagtig baron i en tronsal med to hætteklædte skikkelser foran sig.",
+  "src": "afsnit/09-bog-og-film-3.webp"
+ },
+ "09-bog-og-film#2": {
+  "heading": "Tiden",
+  "skip": false,
+  "motif": "Deep inside a cavernous Fremen sietch cut from red sandstone, soft glowing orange lanterns illuminate an intimate underground chamber. A hooded figure in a dark stillsuit stands quietly from behind beside a tiny carved stone cradle resting on woven spice-fiber carpets. Shadowy archways lead into subterranean halls where stylized figures move in silence. Above the alcove, an abstract relief depicting two moons and an hourglass motif is etched into the rough cave wall. The composition uses rich gouache textures, deep ink shadows, and warm terracotta tones to evoke the quiet passage of years deep within the rock.",
+  "caption": "Et stille hjørne i sietchen, hvor tiden måles i stjerners gang og slægtleds fødsel dybt under sandet.",
+  "alt": "En klippehule med en udskåret vugge og en tilhyllet figur i dæmpet belysning.",
+  "src": "afsnit/09-bog-og-film-2.webp"
+ },
+ "09-bog-og-film#1": {
+  "heading": "Chani",
+  "skip": false,
+  "motif": "A 1960s sci-fi book cover illustration in gouache and black ink. At dusk on Arrakis, under twin pale moons, a solitary hooded Fremen figure in a worn, dusty stillsuit walks away into the foreground, turning her back on a distant spectacle. In the midground, a massive crowd of stylized, shadowed figures kneels on a high sand dune, facing a looming, radiant emblem framed by glowing orange spice dust. The departing figure's head is slightly turned, revealing a glimpse of luminous blue eyes beneath her deep cowl. Deep indigo skies, fiery orange dust clouds, and heavy inked textures capture a dramatic contrast of faith and doubt.",
+  "caption": "En enlig Fremen-skikkelse vender ryggen til en knælende skare under Arrakis' dobbelte måner.",
+  "alt": "En hætteklædt skikkelse går væk fra en stor knælende menneskemængde i ørkenen.",
+  "src": "afsnit/09-bog-og-film-1.webp"
  }
 }
