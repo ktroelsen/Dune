@@ -294,5 +294,53 @@
   "caption": "Et hemmeligt vandreservoir dybt inde i Sietch Tabrs klipper, hvor fremenerne samles i skyggerne.",
   "alt": "En underjordisk klippehule med et blåt vandreservoir og hætteklædte skikkelser.",
   "src": "afsnit/07-part-two-blandt-fremen-1.webp"
+ },
+ "08-part-two-den-hellige-krig#6": {
+  "heading": "Den hellige krig",
+  "skip": false,
+  "motif": "A dramatic twilight desert scene painted in vibrant 1960s gouache hues. In the foreground, a slender mechanical thumper device is driven deep into a high dune, its metallic rhythmic hammer pulsing against glowing orange sand. A solitary, hooded Fremen figure clad in a dark, weathered stillsuit stands nearby, seen from behind as they watch a colossal sandorm erupt from the distant sands. The colossal worm rises like a mountain against a deep purple twilight sky filled with swirls of orange spice dust. In the upper sky, tiny geometric warships scatter into the atmosphere, leaving vibrant trails of exhaust.",
+  "caption": "En enlig fremen kalder en gigantisk sandorm til sig i ørkenens skumring, mens krigen begynder.",
+  "alt": "En hætteklædt figur står foran en kæmpemæssig sandorm i et orange ørkenlandskab.",
+  "src": "afsnit/08-part-two-den-hellige-krig-6.webp"
+ },
+ "08-part-two-den-hellige-krig#5": {
+  "heading": "Duellen",
+  "skip": false,
+  "motif": "A 1960s sci-fi book cover style gouache-and-ink painting depicting a high-stakes duel in a vast, brutalist imperial hall. High geometric pillars frame a polished stone floor, reflecting harsh golden sunlight streaming through high slitted windows. In the center, two small, stylized figures are caught in dynamic silhouette mid-combat, their thin blades drawn. On an elevated dais in the background, shadowed figures in ornate robes and hooded Fremen warriors stand watching in tense silence. The palette features deep rust, stark black ink shadows, and ochre highlights, capturing an atmosphere of ancient royal drama and lethal tension.",
+  "caption": "To silhuetter duellerer med knive på et blankt stengulv i en enorm tronsal foran stumme tilskuere.",
+  "alt": "To små figurer i drabelig knivduel midt i en kæmpe, solbelyst tronsal.",
+  "src": "afsnit/08-part-two-den-hellige-krig-5.webp"
+ },
+ "08-part-two-den-hellige-krig#4": {
+  "heading": "Slaget om Arrakeen",
+  "skip": false,
+  "motif": "A high-contrast gouache and ink composition in 1960s sci-fi book cover style depicting the catastrophic breach of a towering stone ridge. A jagged fissure splits the colossal mesa wall, surrounded by billows of swirling ochre and violet dust from a howling sandstorm. Giant, segmented sandworms emerge through the shattered opening, their massive cylindrical bodies looming over tiny, dark figures of fleeing soldiers below. Retro-futuristic imperial transport ships lie half-buried and broken in the sand. Bold black ink outlines, textured brushwork, and vivid orange spice hues capture the chaotic turn of battle.",
+  "caption": "Fremenerne bryder igennem Skjoldvæggen på kæmpemæssige sandorme under en voldsom sandstorm.",
+  "alt": "Gigantiske sandorme bryder igennem en klippedal i en gylden sandstorm.",
+  "src": "afsnit/08-part-two-den-hellige-krig-4.webp"
+ },
+ "08-part-two-den-hellige-krig#3": {
+  "heading": "Krigsrådet",
+  "skip": false,
+  "motif": "A vast, cavernous subterranean council hall carved into warm ochre rock, painted in rich gouache with heavy ink outlines. On a high stone podium stands a small, hooded figure in dark Stillsuit robes with arms raised high. Below, a dense crowd of stylized Fremen figures, their eyes glowing with vivid cobalt-blue melange intensity, reach upwards in feverish devotion. Orange spice-smoke drifts through dramatic light shafts. In the immediate foreground, shadowed by a massive carved pillar, a lone female figure stands rigid, looking on from behind with a hesitant stance, captured in a classic 1960s retro science-fiction illustration composition.",
+  "caption": "Paul taler til det fremenske krigsråd i den underjordiske grotte, mens forsamlingen med lysende blå øjne jubler.",
+  "alt": "En hætteklædt skikkelse taler til en stor forsamling i en mørk klippehule.",
+  "src": "afsnit/08-part-two-den-hellige-krig-3.webp"
+ },
+ "08-part-two-den-hellige-krig#2": {
+  "heading": "Livets Vand",
+  "skip": false,
+  "motif": "A 1960s science-fiction book cover illustration rendered in rich gouache and heavy black ink. Inside a dimly lit subterranean sietch cavern, a reclining robed figure rests on a raised geometric stone slab. Around the altar, small, hooded Fremen figures in dark stillsuits stand in silent vigil. In the sharp foreground, an intricate ceramic vial filled with glowing azure liquid sits beside a carved stone basin, illuminating the surrounding stone with bright blue light. Swirling orange spice dust floats through the cavern air, creating striking contrasts of indigo shadow and vibrant neon hues. The atmosphere is mystical, heavy, and profound.",
+  "caption": "I sietchens mørke ritualkammer hviler en kappeklædt figur på et stenalter, omgivet af glødende blå væske og tavse skikkelser.",
+  "alt": "En kappeklædt skikkelse ligger på et stenalter i en hule fyldt med blåt lys.",
+  "src": "afsnit/08-part-two-den-hellige-krig-2.webp"
+ },
+ "08-part-two-den-hellige-krig#1": {
+  "heading": "Sietch Tabr falder",
+  "skip": false,
+  "motif": "A 1960s sci-fi gouache-and-ink illustration depicting the sudden destruction of a hidden desert sanctuary. In the background, massive jagged rock formations crack open under violent explosions of yellow and magenta fire as heavy, bulbous Harkonnen war-machines hover in a smoky twilight sky. Thick plumes of dark ink-drawn smoke billow into the atmosphere. In the lower foreground, small, hooded Fremen figures in dust-colored stillsuits hurry away across dark orange sand dunes, their blue-within-blue eyes glinting faintly in the shadows. The atmosphere is apocalyptic and urgent, painted with rich gouache textures and dramatic linework.",
+  "caption": "Sietch Tabr ødelægges af Harkonnernes luftangreb, mens overlevende fremener flygter mod syd over sandet.",
+  "alt": "En bombeangrebet klippehule i ørkenen med flygtende, hætteklædte silhuetter i forgrunden.",
+  "src": "afsnit/08-part-two-den-hellige-krig-1.webp"
  }
 }
