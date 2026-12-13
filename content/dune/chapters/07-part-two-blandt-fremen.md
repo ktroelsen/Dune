@@ -24,9 +24,13 @@ Part Two fortsætter, lige hvor Part One slap. Paul og Jessica følger Stilgars 
 
 ## Sietch Tabr
 
+![En underjordisk klippehule med et blåt vandreservoir og hætteklædte skikkelser.](afsnit/07-part-two-blandt-fremen-1.webp "Et hemmeligt vandreservoir dybt inde i Sietch Tabrs klipper, hvor fremenerne samles i skyggerne.")
+
 Stilgar fører dem til Sietch Tabr, et skjult samfund i klipperne med store, hemmelige vandreserver. Stilgar er overbevist om, at Paul er Lisan al-Gaib, den lovede frelser. Mange andre, især de unge krigere som Chani, synes, at profetien er overtro. For dem er Paul bare endnu en fremmed fra imperiet.
 
 ## Livets Vand
+
+![En tilsløret skikkelse over for en lysende krukke i en mørk klippehelligdom.](afsnit/07-part-two-blandt-fremen-2.webp "En tilsløret kvinde står ved et alter med den lysende væske i sietchens dunkle helligdom.")
 
 Sietchens gamle Pastor Moder er døende, og fremenerne har brug for en ny. Jessica skal drikke Livets Vand – en giftig væske fra en druknet sandorm. Mænd, der drikker den, dør. Kun en kvinde, der kan omdanne giften i sin krop, overlever.
 
@@ -36,6 +40,8 @@ Som Pastor Moder begynder Jessica at sprede profetien. Hun vil have fremenerne t
 
 ## Usul og Muad'Dib
 
+![En fremen-figur klatrer op ad en enorm sandorm i et gyldent ørkenlandskab.](afsnit/07-part-two-blandt-fremen-3.webp "Paul bestiger sin første kæmpemæssige sandorm ved hjælp af fremenernes skaberkroge i ørkenen.")
+
 Paul lærer fremenernes måde at leve på. Han går med sandgang, kæmper med Chani og Stilgars krigere mod Harkonnernes krydderihøstere og bliver en dygtig guerillakriger. Han får sit hemmelige navn i sietchen: Usul, »styrken i søjlens fod«. Og han vælger selv et navn, alle må kende: Muad'Dib, efter ørkenmusen, der overlever i sandet.
 
 Paul og Chani forelsker sig. Hun viser ham ørkenen, og han siger, at han ikke vil være nogens messias – han vil kæmpe sammen med fremenerne, ikke lede dem. Men Paul har syner af, at det ender med en hellig krig, og han er bange for at tage sydpå, hvor de mest troende bor.
@@ -43,6 +49,8 @@ Paul og Chani forelsker sig. Hun viser ham ørkenen, og han siger, at han ikke v
 Det store øjeblik kommer, da Paul skal ride på sin første sandorm. Han kalder en kæmpe orm og klatrer op på den. Fremenerne er imponerede: den er en af de største, nogen har set.
 
 ## Feyd-Rautha
+
+![Monokrom arena under en sort sol med en silhuet af en gladiator.](afsnit/07-part-two-blandt-fremen-4.webp "En gladiatorsilhuet står i en enorm, monokrom arena under en sort sol på Harkonnernes hjemplanet.")
 
 På Giedi Prime, Harkonnernes hjemplanet under en sort sol, hvor alt er sort og hvidt, møder vi baronens yngste nevø, Feyd-Rautha. På sin fødselsdag kæmper han i en arena mod fangne Atreides-soldater og dræber dem foran et jublende publikum. Han er dygtig, grusom og uforudsigelig.
 
@@ -52,8 +60,12 @@ Bene Gesserit sender lady Margot Fenring til Feyd-Rautha. Hun skal teste ham –
 
 ## Kejseren og Irulan
 
+![En slank figur i hvid robe sidder ved et stort skrivebord i et palads.](afsnit/07-part-two-blandt-fremen-5.webp "Prinsesse Irulan nedskriver sine tanker i kejserpaladsets enorme haller på Kaitain.")
+
 På Kaitain følger prinsesse Irulan med i, hvad der sker. Hun skriver dagbog og forstår, at hendes far har hjulpet Harkonnerne med at dræbe hertug Leto – noget, der kan få Landsraad til at vende sig mod kejseren, hvis det kommer frem.
 
 ## Gurney vender tilbage
+
+![To tilslørede skikkelser tager hinandens hænder i en støvet klippekløft ved et køretøj.](afsnit/07-part-two-blandt-fremen-6.webp "Paul og Gurney genforenes i en stejl kløft under et bagholdsangreb på en krydderismugler.")
 
 Under et angreb på nogle krydderismuglere opdager Paul, at Gurney Halleck har overlevet. Gurney er blevet smugler og har kæmpet videre mod Harkonnerne på egen hånd. Han bliver overlykkelig over at se Paul. Og han fortæller, hvor hus Atreides gemte sine atomvåben på Arrakis. Det får stor betydning.

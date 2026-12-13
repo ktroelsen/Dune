@@ -246,5 +246,53 @@
   "caption": "Et overlevelsessæt og den falske gifttand ligger klar i paladset, mens fjendtlige skibe ankommer i natten.",
   "alt": "Et overlevelsessæt og en gifttand på et bord i et palads med rumskibe udenfor.",
   "src": "afsnit/06-part-one-forraederiet-1.webp"
+ },
+ "07-part-two-blandt-fremen#6": {
+  "heading": "Gurney vender tilbage",
+  "skip": false,
+  "motif": "A dramatic 1960s sci-fi gouache and ink painting set inside a shadowy, amber-lit canyon on Arrakis. A heavy, treaded spice-smuggler crawler machine sits disabled, venting clouds of glowing orange melange dust into the twilight air. In the foreground, two small figures in bulky gray stillsuits and draped desert hoods grasp each other's forearms in an emotional reunion, their faces completely shadowed by hoods and rebreathers. Other hooded Fremen warriors emerge from the surrounding ink-hatched sandstone cliffs. The atmosphere is charged with warm ochres, deep violet shadows, and vivid orange dust particles.",
+  "caption": "Paul og Gurney genforenes i en stejl kløft under et bagholdsangreb på en krydderismugler.",
+  "alt": "To tilslørede skikkelser tager hinandens hænder i en støvet klippekløft ved et køretøj.",
+  "src": "afsnit/07-part-two-blandt-fremen-6.webp"
+ },
+ "07-part-two-blandt-fremen#5": {
+  "heading": "Kejseren og Irulan",
+  "skip": false,
+  "motif": "Inside a colossal, sunlit marble hall on the imperial world of Kaitain, towering geometric archways open to pristine terraced gardens under a pale sky. A solitary, slender figure in an intricate, flowing ivory robe sits at a massive obsidian desk, seen from behind. She holds a thin metallic stylus over a glowing, translucent ledger device, recording secret royal entries. Shadows stretch long across the polished floor, emphasizing solitude and political intrigue. The palette features cool blues, rich creams, and deep charcoal gouache washes with delicate black ink line work, evoking a mid-century sci-fi paperback aesthetic.",
+  "caption": "Prinsesse Irulan nedskriver sine tanker i kejserpaladsets enorme haller på Kaitain.",
+  "alt": "En slank figur i hvid robe sidder ved et stort skrivebord i et palads.",
+  "src": "afsnit/07-part-two-blandt-fremen-5.webp"
+ },
+ "07-part-two-blandt-fremen#4": {
+  "heading": "Feyd-Rautha",
+  "skip": false,
+  "motif": "A stark retro-futuristic arena under a black sun on a monochromatic world. Towering, brutalist obsidian structures stretch upwards, casting harsh, high-contrast shadows. From a low-angle perspective behind a solitary, armored gladiator figure holding a slender blade, we look out into a vast geometric amphitheater filled with dense, stylized crowds. A ghostly white sun hangs in a pitch-black sky, illuminating the stark architecture in sharp black-and-white tones. Heavy ink outlines and smooth gouache washes create a cold, menacing atmosphere, emphasizing the cruel power and gladiatorial grandeur of the Harkonnen homeworld.",
+  "caption": "En gladiatorsilhuet står i en enorm, monokrom arena under en sort sol på Harkonnernes hjemplanet.",
+  "alt": "Monokrom arena under en sort sol med en silhuet af en gladiator.",
+  "src": "afsnit/07-part-two-blandt-fremen-4.webp"
+ },
+ "07-part-two-blandt-fremen#3": {
+  "heading": "Usul og Muad'Dib",
+  "skip": false,
+  "motif": "A dynamic mid-range gouache-and-ink painting showing a stylized Fremen figure in a dark slate-grey stillsuit scaling the massive ringed flank of an enormous sandworm. The figure, seen from behind, uses twin metal maker-hooks to leverage open a fleshy segment of the creature's thick, sand-dusted hide. Swirling clouds of orange spice dust envelope the giant ribbed body as it surges upward through dramatic golden sand dunes. Deep ink shading and vibrant washes of turquoise, ochre, and vermilion create a retro 1960s sci-fi atmosphere, emphasizing the vast scale of the desert beast.",
+  "caption": "Paul bestiger sin første kæmpemæssige sandorm ved hjælp af fremenernes skaberkroge i ørkenen.",
+  "alt": "En fremen-figur klatrer op ad en enorm sandorm i et gyldent ørkenlandskab.",
+  "src": "afsnit/07-part-two-blandt-fremen-3.webp"
+ },
+ "07-part-two-blandt-fremen#2": {
+  "heading": "Livets Vand",
+  "skip": false,
+  "motif": "Inside a cavernous sietch sanctuary carved from bedrock, an ornate glass vessel rests upon a stone altar, filled with luminous turquoise fluid—the Water of Life. Silhouetted against flickering oil lamps, a veiled female figure in flowing ceremonial robes reaches towards the sacred chalice. Surrounding the altar in deep shadow, small hooded Fremen acolytes stand in silence, their eyes glowing faintly blue in the gloom. Wisps of blue vapor and orange spice dust swirl around the altar, creating a surreal mystical atmosphere in deep gouache tones of ultramarine, indigo, and warm amber.",
+  "caption": "En tilsløret kvinde står ved et alter med den lysende væske i sietchens dunkle helligdom.",
+  "alt": "En tilsløret skikkelse over for en lysende krukke i en mørk klippehelligdom.",
+  "src": "afsnit/07-part-two-blandt-fremen-2.webp"
+ },
+ "07-part-two-blandt-fremen#1": {
+  "heading": "Sietch Tabr",
+  "skip": false,
+  "motif": "Deep inside a vast subterranean cavern carved from warm orange sandstone, a subterranean water basin stretches out beneath massive ancient arches. Soft turquoise illumination glows from beneath the mirror-like surface of the sacred reservoir, casting shimmering ripples across the high rock vault above. On a narrow stone bridge over the water, several small, stylized figures in shadowed, dark-brown stillsuits gather in conversation. Their faces are hidden beneath deep cowls, with only faint, luminescent blue eyes visible in the dim light. Gouache textures create rich dry-brush tones of rust-orange rock and deep cyan shadows, framed by bold retro 1960s sci-fi ink line work.",
+  "caption": "Et hemmeligt vandreservoir dybt inde i Sietch Tabrs klipper, hvor fremenerne samles i skyggerne.",
+  "alt": "En underjordisk klippehule med et blåt vandreservoir og hætteklædte skikkelser.",
+  "src": "afsnit/07-part-two-blandt-fremen-1.webp"
  }
 }
