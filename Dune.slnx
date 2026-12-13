@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Dune.Api/Dune.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Dune.Tests/Dune.Tests.csproj" />
+  </Folder>
+</Solution>

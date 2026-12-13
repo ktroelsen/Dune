@@ -1,0 +1,27 @@
+{
+  "id": "dune",
+  "title": "Dune",
+  "subtitle": "Part One og Part Two – klar til Part Three i biografen",
+  "cover": "forside.webp",
+  "intro": "Kan du huske, hvorfor krydderiet er så vigtigt, hvem der forrådte hertug Leto, og hvad der skete, da Paul drak Livets Vand? Læs eller lyt dig igennem universet, personerne og begge film – og bliv klar til Dune: Part Three.",
+  "chapters": [
+    "01-velkommen-til-dune",
+    "02-universet",
+    "03-arrakis-og-fremen",
+    "04-personerne",
+    "05-part-one-ankomsten",
+    "06-part-one-forraederiet",
+    "07-part-two-blandt-fremen",
+    "08-part-two-den-hellige-krig",
+    "09-bog-og-film",
+    "10-part-three",
+    "11-klar-til-biografen"
+  ],
+  "years": { "before": "BG", "after": "AG", "today": false },
+  "guide": {
+    "intro": "Tag et billede af en plakat, en bogforside, en figur eller en tekst om Dune, så fortæller guiden, hvad det er, og hvor du kan læse mere.",
+    "placeholder": "Fx: Hvem er det på plakaten?"
+  },
+  "podcasts": [],
+  "extras": []
+}

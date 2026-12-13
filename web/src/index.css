@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+/* Desert palette (docs/billedstil.md). Semantic tokens; dark mode swaps their values, so
+   components only use bg-ink / bg-surface / text-fg / text-muted / border-line / accent. */
+@theme {
+  --color-ink: #f1e5cc;          /* sand */
+  --color-surface: #fbf5e9;
+  --color-surface-2: #e9d8b4;
+  --color-line: #d8c296;
+  --color-fg: #1d1712;
+  --color-muted: #6a5a45;
+  --color-accent: #9c4515;       /* spice */
+  --color-accent-strong: #7f3711;
+  --color-on-accent: #fff8ee;
+  --color-blue: #1f4c86;         /* blue-within-blue (the eyes of the spice) */
+  --color-ochre: #c98b2c;        /* dune gold */
+  --color-jade: #2f6b66;         /* sietch teal */
+  --color-mark: rgb(201 139 44 / 0.35);
+  --color-danger: #a3201b;
+
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-ink: #15110d;          /* desert night */
+    --color-surface: #211a13;
+    --color-surface-2: #2e241a;
+    --color-line: #45372a;
+    --color-fg: #f2e7d3;
+    --color-muted: #b4a286;
+    --color-accent: #ec8a4c;
+    --color-accent-strong: #d6733a;
+    --color-on-accent: #15110d;
+    --color-blue: #7eaee6;
+    --color-ochre: #e0ad55;
+    --color-jade: #6fb3a9;
+    --color-mark: rgb(224 173 85 / 0.25);
+    --color-danger: #f28b82;
+  }
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink text-fg antialiased;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Thin frame around pictures: a spice-coloured line with a little margin. */
+.art-frame {
+  @apply rounded-xl border-2 border-accent/70 p-1;
+}
+
+/* Map: tiles toned towards the palette, round markers. */
+.map-themed .leaflet-tile-pane {
+  filter: sepia(0.45) saturate(0.8) contrast(0.95);
+}
+@media (prefers-color-scheme: dark) {
+  .map-themed .leaflet-tile-pane {
+    filter: sepia(0.4) saturate(0.7) brightness(0.75);
+  }
+}
+.map-themed {
+  font-family: var(--font-sans);
+}
+.map-dot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background: var(--color-accent);
+  border: 2px solid #1c1a17;
+  box-shadow: 0 0 0 2px #f1e5cc;
+}
+.map-dot-on {
+  background: var(--color-blue);
+}
+.map-dot-dim {
+  opacity: 0.35;
+}
+.map-dot-ruin {
+  background: #9a8f80;
+  border-color: #5c544a;
+  opacity: 0.8;
+}
+.map-dot-landscape {
+  background: transparent;
+  border-color: var(--color-jade);
+  border-style: dashed;
+}
+.map-dot-pulse {
+  background: var(--color-blue);
+  animation: map-pulse 1.2s ease-out infinite;
+}
+@keyframes map-pulse {
+  0% {
+    box-shadow: 0 0 0 2px #f3e9d2, 0 0 0 2px rgb(34 87 138 / 0.6);
+  }
+  100% {
+    box-shadow: 0 0 0 2px #f3e9d2, 0 0 0 16px rgb(34 87 138 / 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-dot-pulse {
+    animation: none;
+  }
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+  border: 2px solid var(--color-accent);
+}
+
+/* Slideshow: each new picture fades in. */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.fade-in {
+  animation: fade-in 0.7s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    animation: none;
+  }
+}

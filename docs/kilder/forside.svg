@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1d3a"/>
+      <stop offset="0.45" stop-color="#8a3b2a"/>
+      <stop offset="0.8" stop-color="#e08a3c"/>
+      <stop offset="1" stop-color="#f2c26b"/>
+    </linearGradient>
+    <linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9772f"/><stop offset="1" stop-color="#7a3a17"/></linearGradient>
+    <linearGradient id="d2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a65a24"/><stop offset="1" stop-color="#5a2810"/></linearGradient>
+    <linearGradient id="d3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e3416"/><stop offset="1" stop-color="#2b140a"/></linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff2c8"/><stop offset="0.5" stop-color="#ffd27a" stop-opacity="0.9"/><stop offset="1" stop-color="#ffb04a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <g fill="#fff7e3" opacity="0.8">
+    <circle cx="120" cy="80" r="2"/><circle cx="300" cy="140" r="1.5"/><circle cx="520" cy="60" r="2"/><circle cx="760" cy="110" r="1.4"/>
+    <circle cx="980" cy="50" r="1.8"/><circle cx="1400" cy="90" r="1.6"/><circle cx="1520" cy="170" r="1.3"/><circle cx="660" cy="190" r="1.2"/>
+    <circle cx="220" cy="230" r="1.2"/><circle cx="1260" cy="40" r="1.5"/>
+  </g>
+  <!-- two moons -->
+  <circle cx="1220" cy="190" r="74" fill="#f6ead2"/>
+  <circle cx="1252" cy="174" r="70" fill="#4a2b3c" opacity="0.35"/>
+  <circle cx="1360" cy="290" r="30" fill="#efdcb8"/>
+  <!-- setting sun -->
+  <circle cx="430" cy="610" r="210" fill="url(#sun)"/>
+  <path d="M0 640 C 220 560, 420 600, 640 560 S 1100 500, 1300 560 S 1520 600, 1600 580 V900 H0Z" fill="url(#d1)"/>
+  <!-- a worm's ridge in the far sand -->
+  <path d="M760 600 C 860 575, 960 585, 1060 570" stroke="#e9a35a" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M0 720 C 260 640, 520 700, 760 660 S 1180 620, 1400 680 S 1560 700, 1600 690 V900 H0Z" fill="url(#d2)"/>
+  <path d="M0 820 C 300 740, 560 800, 860 770 S 1300 740, 1600 790 V900 H0Z" fill="url(#d3)"/>
+  <!-- a lone walker on the near crest -->
+  <g transform="translate(1080 758)" fill="#1a0d06">
+    <circle cx="0" cy="-34" r="7"/>
+    <path d="M-7 -27 L7 -27 L10 0 L4 0 L2 -12 L-2 -12 L-4 0 L-10 0Z"/>
+    <path d="M10 -26 L22 -4" stroke="#1a0d06" stroke-width="3"/>
+  </g>
+</svg>

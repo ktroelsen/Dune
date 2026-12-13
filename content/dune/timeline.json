@@ -1,0 +1,29 @@
+{
+  "periods": [
+    { "id": "jihad", "label": "Den Butlerianske Jihad", "from": -201, "to": -108 },
+    { "id": "imperiet", "label": "Gildet og Imperiet", "from": 0, "to": 10175 },
+    { "id": "barndom", "label": "Pauls barndom på Caladan", "from": 10175, "to": 10191 },
+    { "id": "part-one", "label": "Part One", "from": 10191, "to": 10192 },
+    { "id": "part-two", "label": "Part Two", "from": 10192, "to": 10194 },
+    { "id": "part-three", "label": "Part Three", "from": 10205, "to": 10206 }
+  ],
+  "events": [
+    { "year": -201, "label": "Menneskene gør oprør mod de tænkende maskiner", "chapter": "02-universet" },
+    { "year": -108, "label": "Maskinerne er besejret. Nyt bud: ingen maskine må efterligne et menneskes sind", "chapter": "02-universet" },
+    { "year": 0, "label": "Rumfartsgildet grundlægges – årstallene tælles herfra (AG, »After Guild«)", "chapter": "02-universet" },
+    { "year": 10175, "label": "Paul Atreides bliver født på Caladan", "chapter": "04-personerne" },
+    { "year": 10191, "label": "Kejseren giver Arrakis og krydderiet til hus Atreides", "chapter": "05-part-one-ankomsten" },
+    { "year": 10191, "label": "Pastor Moder Mohiam tester Paul med gom jabbaren", "chapter": "05-part-one-ankomsten" },
+    { "year": 10191, "label": "Hus Atreides ankommer til Arrakeen", "chapter": "05-part-one-ankomsten" },
+    { "year": 10191, "label": "Dr. Yueh forråder huset. Harkonnerne og sardaukarerne angriber, og hertug Leto dør", "chapter": "06-part-one-forraederiet" },
+    { "year": 10191, "label": "Duncan Idaho og Liet Kynes dør. Paul og Jessica flygter ud i ørkenen", "chapter": "06-part-one-forraederiet" },
+    { "year": 10191, "label": "Paul dræber Jamis og bliver optaget hos Stilgars fremener", "chapter": "06-part-one-forraederiet" },
+    { "year": 10192, "label": "Jessica drikker Livets Vand og bliver Pastor Moder", "chapter": "07-part-two-blandt-fremen" },
+    { "year": 10192, "label": "Paul bliver Usul og Muad'Dib og rider på sin første sandorm", "chapter": "07-part-two-blandt-fremen" },
+    { "year": 10192, "label": "Feyd-Rautha får magten over Arrakis", "chapter": "07-part-two-blandt-fremen" },
+    { "year": 10193, "label": "Harkonnerne ødelægger Sietch Tabr. Paul drikker Livets Vand i syd", "chapter": "08-part-two-den-hellige-krig" },
+    { "year": 10193, "label": "Slaget om Arrakeen. Paul dræber baronen og Feyd-Rautha og bliver kejser", "chapter": "08-part-two-den-hellige-krig" },
+    { "year": 10193, "label": "De store huse nægter at anerkende Paul – den hellige krig begynder", "chapter": "08-part-two-den-hellige-krig" },
+    { "year": 10205, "label": "Dune Messiah (bogen bag Part Three): 12 år senere er Paul kejser", "chapter": "10-part-three" }
+  ]
+}

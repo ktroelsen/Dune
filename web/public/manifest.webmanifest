@@ -1,0 +1,16 @@
+{
+  "name": "Dune – klar til Part Three",
+  "short_name": "Dune",
+  "description": "Dune Part One og Part Two – klar til Part Three i biografen",
+  "lang": "da",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1e5cc",
+  "theme_color": "#b0501b",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
